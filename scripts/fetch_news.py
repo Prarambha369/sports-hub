@@ -29,15 +29,15 @@ PER_FEED = 12
 # empty HTTP 202 from GitHub's runners, while site.api.espn.com still works.
 FEEDS = [
     ("football", "Football", "https://www.espn.com/espn/rss/soccer/news", "soccer/all"),
-    ("cricket", "Cricket", "https://www.espn.com/espn/rss/cricket/news", None),
+    ("cricket", "Cricket", "https://www.espn.com/espn/rss/cricket/news", "cricket/all"),
     ("nba", "NBA", "https://www.espn.com/espn/rss/nba/news", "basketball/nba"),
     ("nfl", "NFL", "https://www.espn.com/espn/rss/nfl/news", "football/nfl"),
     ("f1", "Formula 1", "https://www.espn.com/espn/rss/f1/news", "racing/f1"),
-    ("ufc", "UFC", "https://www.espn.com/espn/rss/mma/news", "mma/ufc"),
-    ("tennis", "Tennis", "https://www.espn.com/espn/rss/tennis/news", "tennis/atp"),
-    ("rugby", "Rugby", "https://www.espn.com/espn/rss/rugby/news", None),
-    ("golf", "Golf", "https://www.espn.com/espn/rss/golf/news", "golf/pga"),
-    ("motorsport", "Motorsport", "https://www.espn.com/espn/rss/rpm/news", "racing/nascar-premier"),
+    ("ufc", "UFC", "https://www.espn.com/espn/rss/mma/news", "mma/all"),
+    ("tennis", "Tennis", "https://www.espn.com/espn/rss/tennis/news", "tennis/all"),
+    ("rugby", "Rugby", "https://www.espn.com/espn/rss/rugby/news", "rugby/all"),
+    ("golf", "Golf", "https://www.espn.com/espn/rss/golf/news", "golf/all"),
+    ("motorsport", "Motorsport", "https://www.espn.com/espn/rss/rpm/news", "racing/all"),
     ("boxing", "Boxing", "https://www.espn.com/espn/rss/boxing/news", None),
     ("hockey", "Hockey", "https://www.espn.com/espn/rss/nhl/news", "hockey/nhl"),
 ]
@@ -111,7 +111,9 @@ def main():
         for src, reader in sources:
             try:
                 entries = list(reader(src))
-                break
+                if entries:
+                    break
+                print(f"skip {src}: no items", file=sys.stderr)
             except Exception as e:
                 print(f"skip {src}: {e}", file=sys.stderr)
         if not entries:
