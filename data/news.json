@@ -1,524 +1,308 @@
 {
- "fetchedAt": "2026-12-25T18:42:20+00:00",
+ "fetchedAt": "2026-12-26T01:09:17+00:00",
  "items": [
   {
-   "title": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
-   "summary": "Check here for top moments and TDs from Week 16.",
-   "link": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026",
-   "published": "2026-12-25T18:35:30Z",
+   "title": "Trent to sign with Blazers after being released by Bucks, sources say",
+   "summary": "The Bucks released Gary Trent Jr. on Friday and Trent now intends to sign a veteran minimum deal with the Trail Blazers, sources told ESPN.",
+   "link": "https://www.espn.com/nba/story/_/id/50879867/sources-trent-sign-blazers-release-bucks",
+   "published": "2026-12-26T00:09:44+00:00",
+   "source": "ESPN",
+   "sport": "nba",
+   "sportLabel": "NBA"
+  },
+  {
+   "title": "Wemby battles through physical Knicks with 41, silences MSG in clutch",
+   "summary": "Victor Wembanyama and the Spurs played with a \"special anger\" in their NBA Finals rematch, as the Frenchman powered through a physical Knicks defense for 41 points.",
+   "link": "https://www.espn.com/nba/story/_/id/50880361/wemby-battles-physical-knicks-defense-clutch-win",
+   "published": "2026-12-26T00:09:44+00:00",
+   "source": "ESPN",
+   "sport": "nba",
+   "sportLabel": "NBA"
+  },
+  {
+   "title": "Celtics run regular-season win streak to 11 with blowout victory over Heat",
+   "summary": "Jayson Tatum scored 30 points with nine assists, and the Celtics extended their regular-season winning streak to 11 games by dismantling the Heat on Friday.",
+   "link": "https://www.espn.com/nba/story/_/id/50880221/celtics-run-win-streak-11-blowout-win-heat",
+   "published": "2026-12-26T00:09:44+00:00",
+   "source": "ESPN",
+   "sport": "nba",
+   "sportLabel": "NBA"
+  },
+  {
+   "title": "KAT 'surprised' by timing of Knicks' extension; happy to stay with 'brother' Brunson",
+   "summary": "Karl-Anthony Towns said he was 'surprised' by the timing of the Knicks' four-year, $220 million extension after the team made the shocking statement in October that it was halting talks.",
+   "link": "https://www.espn.com/nba/story/_/id/50880554/knicks-towns-surprised-timing-contract-extension",
+   "published": "2026-12-26T00:09:44+00:00",
+   "source": "ESPN",
+   "sport": "nba",
+   "sportLabel": "NBA"
+  },
+  {
+   "title": "Sources: DeRozan, Nuggets exploring split amid frustration over his role",
+   "summary": "Frustrated by his diminishing role, DeMar DeRozan isn't expected to rejoin the Nuggets in the near future while either a trade or release is explored, sources told ESPN.",
+   "link": "https://www.espn.com/nba/story/_/id/50875643/demar-derozan-nuggets-exploring-split-amid-reduced-role",
+   "published": "2026-12-26T00:09:44+00:00",
+   "source": "ESPN",
+   "sport": "nba",
+   "sportLabel": "NBA"
+  },
+  {
+   "title": "Durant, sporting KD19s, open to reconciliation with Nike",
+   "summary": "Kevin Durant expressed a desire Wednesday to work toward a reconciliation with Nike after it terminated its partnership with him.",
+   "link": "https://www.espn.com/nba/story/_/id/50871145/kevin-durant-says-heart-nike-all-s-days-terminated-deal",
+   "published": "2026-12-26T00:09:44+00:00",
+   "source": "ESPN",
+   "sport": "nba",
+   "sportLabel": "NBA"
+  },
+  {
+   "title": "Lakers sued in preemptive move by Charter, Spectrum SportsNet",
+   "summary": "Charter Communications, Spectrum SportsNet and two affiliated companies sued the Lakers in federal court Wednesday.",
+   "link": "https://www.espn.com/nba/story/_/id/50871492/lakers-sued-charter-spectrum-sportsnet-2-others-tv-rights",
+   "published": "2026-12-26T00:09:44+00:00",
+   "source": "ESPN",
+   "sport": "nba",
+   "sportLabel": "NBA"
+  },
+  {
+   "title": "📈 Power Rankings: The holiday wish list for each of the 30 teams",
+   "summary": "What does your favorite team have on its wish list this holiday season? Our NBA Insiders cover it in this week's Power Rankings.",
+   "link": "https://www.espn.com/nba/story/_/id/50861617/nba-power-rankings-holiday-wish-list-every-team",
+   "published": "2026-12-26T00:09:44+00:00",
+   "source": "ESPN",
+   "sport": "nba",
+   "sportLabel": "NBA"
+  },
+  {
+   "title": "NBA Christmas games: Reasons for hope, concern for 10 contenders",
+   "summary": "'Tis the season for hope. But these 10 contenders also have some coal in their stockings.",
+   "link": "https://www.espn.com/nba/story/_/id/50850095/christmas-lessons-contenders-hope-concern",
+   "published": "2026-12-25T23:48:21+00:00",
+   "source": "ESPN",
+   "sport": "nba",
+   "sportLabel": "NBA"
+  },
+  {
+   "title": "NBA on Christmas: What to watch in LeBron's return to L.A. and a Finals rematch",
+   "summary": "Here's everything you need to know about the five key NBA matchups on Christmas Day, starting with Spurs-Knicks and ending with Nuggets-Warriors.",
+   "link": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats",
+   "published": "2026-12-25T23:48:21+00:00",
+   "source": "ESPN",
+   "sport": "nba",
+   "sportLabel": "NBA"
+  },
+  {
+   "title": "Browns RB Judkins to return from 2-game absence vs. Ravens",
+   "summary": "Browns running back Quinshon Judkins will return to the lineup and play in Sunday's road game against the Ravens after missing the last two games because of a concussion.",
+   "link": "https://www.espn.com/nfl/story/_/id/50879760/browns-rb-judkins-return-2-game-absence-vs-ravens",
+   "published": "2026-12-25T23:45:40+00:00",
    "source": "ESPN",
    "sport": "nfl",
    "sportLabel": "NFL"
   },
   {
-   "title": "Packers' Micah Parsons in Grinch mode for Bears game, affirms anti-Santa stance",
+   "title": "Ravens sack leader Green ruled out vs. Browns with foot injury",
+   "summary": "Ravens sacks leader Mike Green has been ruled out for Sunday's game against the Browns.",
+   "link": "https://www.espn.com/nfl/story/_/id/50879594/ravens-sack-leader-green-ruled-vs-browns-foot-injury",
+   "published": "2026-12-25T23:45:40+00:00",
+   "source": "ESPN",
+   "sport": "nfl",
+   "sportLabel": "NFL"
+  },
+  {
+   "title": "Packers' Franklin adamant he did not try to injure Bears RB Monangai",
+   "summary": "Packers LB Zaire Franklin was adamant he didn't twist RB Kyle Monangai's leg in a play that many Bears players called dirty and that resulted in a knee injury.",
+   "link": "https://www.espn.com/nfl/story/_/id/50880467/packers-franklin-adamant-did-not-try-injure-monangai",
+   "published": "2026-12-25T23:45:24+00:00",
+   "source": "ESPN",
+   "sport": "nfl",
+   "sportLabel": "NFL"
+  },
+  {
+   "title": "Receivers Evans, Samuel among four 49ers ruled out vs. Chiefs on Sunday",
+   "summary": "The 49ers will be without four key starters for Sunday afternoon's game against the Chiefs, including receivers Mike Evans and Deebo Samuel.",
+   "link": "https://www.espn.com/nfl/story/_/id/50879937/receivers-evans-samuel-four-49ers-ruled-sunday",
+   "published": "2026-12-25T23:45:24+00:00",
+   "source": "ESPN",
+   "sport": "nfl",
+   "sportLabel": "NFL"
+  },
+  {
+   "title": "Schottenheimer: Cowboys' scout team cards found, not game plan",
+   "summary": "Cowboys coach Brian Schottenheimer said the team left a packet of scout team cards inside Ford Field, not their game plan, as had been previously reported.",
+   "link": "https://www.espn.com/nfl/story/_/id/50880331/schottenheimer-cowboys-scout-team-cards-found-not-game-plan",
+   "published": "2026-12-25T23:45:24+00:00",
+   "source": "ESPN",
+   "sport": "nfl",
+   "sportLabel": "NFL"
+  },
+  {
+   "title": "Falcons without star RB Robinson, WR London vs. Buccaneers",
+   "summary": "Running back Bijan Robinson and wide receiver Drake London have both been ruled out for the  Falcons for their game Sunday against the Buccaneers.",
+   "link": "https://www.espn.com/nfl/story/_/id/50879618/falcons-star-rb-robinson-wr-london-vs-buccaneers",
+   "published": "2026-12-25T23:45:24+00:00",
+   "source": "ESPN",
+   "sport": "nfl",
+   "sportLabel": "NFL"
+  },
+  {
+   "title": "Lions' St. Brown hopes to play through broken rib with NFC North up for grabs",
+   "summary": "Lions receiver Amon-Ra St. Brown said he suffered a broken rib last week against the Vikings but will \"do everything I can to be out there\" Monday night against the Giants.",
+   "link": "https://www.espn.com/nfl/story/_/id/50875230/lions-amon-ra-st-brown-hopes-play-broken-rib-vs-giants",
+   "published": "2026-12-25T23:45:24+00:00",
+   "source": "ESPN",
+   "sport": "nfl",
+   "sportLabel": "NFL"
+  },
+  {
+   "title": "Seahawks RB Mixon to play for first time in 23 months vs. Rams",
+   "summary": "Seahawks elevated RB Joe Mixon off their practice squad, and he is in line to start against the Rams on Friday night.",
+   "link": "https://www.espn.com/nfl/story/_/id/50880005/seahawks-elevate-mixon-practice-squad-play-vs-rams",
+   "published": "2026-12-25T23:45:24+00:00",
+   "source": "ESPN",
+   "sport": "nfl",
+   "sportLabel": "NFL"
+  },
+  {
+   "title": "Bears rookie center Jones makes first NFL start, replacing struggling Bradbury",
+   "summary": "Bears rookie center Logan Jones replaced veteran Garrett Bradbury in the lineup and started his first NFL game against the Packers on Friday.",
+   "link": "https://www.espn.com/nfl/story/_/id/50879280/bears-center-jones-replaces-bradbury-makes-first-nfl-start",
+   "published": "2026-12-25T23:45:24+00:00",
+   "source": "ESPN",
+   "sport": "nfl",
+   "sportLabel": "NFL"
+  },
+  {
+   "title": "Packers' Parsons goes Grinch mode, stands firmly in anti-Santa camp",
    "summary": "The Packers' Micah Parsons seemed to reaffirm his anti-Santa stance when he arrived for the Christmas Day game against the Chicago Bears wearing a Grinch mask.",
    "link": "https://www.espn.com/nfl/story/_/id/50878816/packers-micah-parsons-goes-grinch-reaffirms-anti-santa",
-   "published": "2026-12-25T18:20:11Z",
+   "published": "2026-12-25T23:45:24+00:00",
    "source": "ESPN",
    "sport": "nfl",
    "sportLabel": "NFL"
   },
   {
-   "title": "Cold weather, bold fashion: Will Anderson Jr. leads NFL Week 16 arrivals",
-   "summary": "NFL players set the tone in Week 16 by arriving in style.",
-   "link": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16",
-   "published": "2026-12-25T17:17:41Z",
+   "title": "🎁 From golf carts to dinosaur bones: Why holiday gift exchanges are a marquee event",
+   "summary": "Whether playing it for fun or sentiment, NFL gift exchanges can mean a lot to a locker room.",
+   "link": "https://www.espn.com/nfl/story/_/id/50860995/nfl-holiday-gift-exchanges-christmas-presents",
+   "published": "2026-12-25T23:45:24+00:00",
    "source": "ESPN",
    "sport": "nfl",
    "sportLabel": "NFL"
   },
   {
-   "title": "Shaqtin' a Fool: Christmas edition",
-   "summary": "Shaqtin' a Fool: Christmas edition",
-   "link": "https://www.espn.com/video/clip/_/id/50878783/christmas-edition",
-   "published": "2026-12-25T17:12:53Z",
-   "source": "ESPN",
-   "sport": "nba",
-   "sportLabel": "NBA"
-  },
-  {
-   "title": "NBA Christmas Day: Victor Wembanyama, Karl-Anthony Towns headline top arrivals",
-   "summary": "The top fits and looks on the holiday as the NBA plays a loaded five-game slate from day to night.",
-   "link": "https://www.espn.com/nba/story/_/id/50875854/nba-christmas-day-2026-arrivals-fashion",
-   "published": "2026-12-25T17:05:06Z",
-   "source": "ESPN",
-   "sport": "nba",
-   "sportLabel": "NBA"
-  },
-  {
-   "title": "NBA Christmas jerseys: Why they're gone and a look back at the classics",
-   "summary": "For a brief moment, holiday sweaters turned into NBA jerseys and teams wore special Christmas gear.",
-   "link": "https://www.espn.com/nba/story/_/id/35302687/what-happened-nba-christmas-jerseys",
-   "published": "2026-12-25T16:56:42Z",
-   "source": "ESPN",
-   "sport": "nba",
-   "sportLabel": "NBA"
-  },
-  {
-   "title": "NBA Christmas Day matchups that lived up to the hype",
-   "summary": "The NBA on Christmas Day is one of the league's oldest traditions, with the game's biggest stars often clashing on the holiday.",
-   "link": "https://www.espn.com/nba/story/_/id/43133002/nba-christmas-day-matchups-lived-hype",
-   "published": "2026-12-25T16:56:07Z",
-   "source": "ESPN",
-   "sport": "nba",
-   "sportLabel": "NBA"
-  },
-  {
-   "title": "Knicks-Spurs and the most memorable regular-season NBA Finals rematches",
-   "summary": "The New York Knicks and San Antonio Spurs face off on Christmas for the first time since the 2026 NBA Finals.",
-   "link": "https://www.espn.com/nba/story/_/id/39612477/nba-finals-regular-season-rematches",
-   "published": "2026-12-25T16:55:11Z",
-   "source": "ESPN",
-   "sport": "nba",
-   "sportLabel": "NBA"
-  },
-  {
-   "title": "Micah Parsons arrives as the Grinch to pivotal Packers' matchup in Chicago",
-   "summary": "Micah Parsons arrives as the Grinch to pivotal Packers' matchup in Chicago",
-   "link": "https://www.espn.com/video/clip/_/id/50878745/micah-parsons-arrives-grinch-pivotal-packers-matchup-chicago",
-   "published": "2026-12-25T16:49:27Z",
+   "title": "Bears clinch playoff berth with wild win over Packers",
+   "summary": "The Bears took an early lead but had to hold on by denying a 2-point conversion attempt.",
+   "link": "https://www.espn.com/nfl/story/_/id/50878714/bears-caleb-williams-packers-jordan-love",
+   "published": "2026-12-25T22:50:17+00:00",
    "source": "ESPN",
    "sport": "nfl",
    "sportLabel": "NFL"
   },
   {
-   "title": "Shaq-a-Claus gives the 'Inside the NBA' crew gifts",
-   "summary": "Shaq-a-Claus gives the 'Inside the NBA' crew gifts",
-   "link": "https://www.espn.com/video/clip/_/id/50878670/shaq-claus-gives-nba-crew-gifts",
-   "published": "2026-12-25T16:22:20Z",
+   "title": "USWNT star Wilson leaving Portland after 7 years: Time to say goodbye",
+   "summary": "Portland Thorns striker Sophia Wilson won't be returning to the club for the 2027 season, she announced Wednesday.",
+   "link": "https://www.espn.com/soccer/story/_/id/50869878/sophia-wilson-leaving-portland-thorns",
+   "published": "2026-12-25T22:48:22+00:00",
+   "source": "ESPN",
+   "sport": "football",
+   "sportLabel": "Football"
+  },
+  {
+   "title": "Pochettino demands 'warriors' in Man United January transfer push",
+   "summary": "Mauricio Pochettino only wants to sign \"warriors\" as rock-bottom Manchester United look to the January transfer window to help turn their season around.",
+   "link": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
+   "published": "2026-12-25T22:48:22+00:00",
+   "source": "ESPN",
+   "sport": "football",
+   "sportLabel": "Football"
+  },
+  {
+   "title": "Spurs' De Zerbi on struggling Solanke: 'I hugged him many times'",
+   "summary": "Roberto De Zerbi has acknowledged Tottenham forward Dominic Solanke is struggling for confidence after a run of one goal in nine matches.",
+   "link": "https://www.espn.com/soccer/story/_/id/50880233/tottenham-roberto-de-zerbi-dominic-solanke",
+   "published": "2026-12-25T22:48:22+00:00",
+   "source": "ESPN",
+   "sport": "football",
+   "sportLabel": "Football"
+  },
+  {
+   "title": "Lammens insists Man United vs. Forest is 'most important of our lives'",
+   "summary": "Senne Lammens says bottom-placed Manchester United must approach the Nottingham Forest clash as the \"most important game of our lives.\"",
+   "link": "https://www.espn.com/soccer/story/_/id/50866379/senne-lammens-manchester-united-nottingham-forest-premier-league",
+   "published": "2026-12-25T22:48:22+00:00",
+   "source": "ESPN",
+   "sport": "football",
+   "sportLabel": "Football"
+  },
+  {
+   "title": "Maresca: City need to recover early-season form to challenge Arsenal",
+   "summary": "Manchester City manager Enzo Maresca admits his side need to rediscover their early-season consistency if they are to challenge for honours.",
+   "link": "https://www.espn.com/soccer/story/_/id/50875022/enzo-maresca-man-city-recover-form-challenge-arsenal",
+   "published": "2026-12-25T22:48:22+00:00",
+   "source": "ESPN",
+   "sport": "football",
+   "sportLabel": "Football"
+  },
+  {
+   "title": "Ronaldo scores 992nd career goal as Al Nassr win Saudi Super Cup",
+   "summary": "Cristiano Ronaldo scored a second-half penalty as Al Nassr beat Al Ahli 3-1 to win the Saudi Super Cup on Wednesday.",
+   "link": "https://www.espn.com/soccer/story/_/id/50867848/cristiano-ronaldo-992nd-goal-al-nassr-saudi-super-cup",
+   "published": "2026-12-25T22:48:22+00:00",
+   "source": "ESPN",
+   "sport": "football",
+   "sportLabel": "Football"
+  },
+  {
+   "title": "Lightning strike kills 6, injures 11 at South Africa soccer tournament",
+   "summary": "A lightning strike killed six people, including amateur soccer players, and injured at least 11 others during a tournament in northern South Africa.",
+   "link": "https://www.espn.com/soccer/story/_/id/50873499/lightning-strike-soccer-south-africa",
+   "published": "2026-12-25T22:48:22+00:00",
+   "source": "ESPN",
+   "sport": "football",
+   "sportLabel": "Football"
+  },
+  {
+   "title": "Morocco confirms 2023 WWC champion Jorge Vilda's exit two months after replacement",
+   "summary": "The Moroccan Football Federation announced on Thursday the end of Jorge Vilda's tenure as head coach of the Morocco women's national team.",
+   "link": "https://www.espn.com/soccer/story/_/id/50874713/morocco-confirms-jorge-vilda-exit-two-months-replacement",
+   "published": "2026-12-25T22:48:22+00:00",
+   "source": "ESPN",
+   "sport": "football",
+   "sportLabel": "Football"
+  },
+  {
+   "title": "👕 Bah! Humbug! Rating 2026's ugliest Christmas soccer sweaters",
+   "summary": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.",
+   "link": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+   "published": "2026-12-25T22:48:22+00:00",
+   "source": "ESPN",
+   "sport": "football",
+   "sportLabel": "Football"
+  },
+  {
+   "title": "Alex Eala raises bar for Philippine tennis with historic 2026 season",
+   "summary": "The past year has seen Alex Eala earn her place among the world's best tennis players. What will 2027 hold?",
+   "link": "https://www.espn.com/espn/story/_/id/50815859/philippine-sports-year-review-alex-eala-2026",
+   "published": "2026-12-25T22:04:57+00:00",
+   "source": "ESPN",
+   "sport": "tennis",
+   "sportLabel": "Tennis"
+  },
+  {
+   "title": "Two lost picks, a $15M fine and the GM suspended: Why the NBA was hard on the Bucks",
+   "summary": "How does this compare to Kawhi? Our insiders answer the biggest questions about Gary Trent Jr and the Bucks.",
+   "link": "https://www.espn.com/nba/story/_/id/50832236/the-bucks-gary-trent-jr-cap-circumvention-faq",
+   "published": "2026-12-25T21:27:06+00:00",
    "source": "ESPN",
    "sport": "nba",
    "sportLabel": "NBA"
   },
   {
-   "title": "Shreyanka Patil scores the most runs in an over in women's List-A cricket",
-   "summary": "The Karnataka allrounder hit five sixes in an over to score a 53-ball hundred against Tripura",
-   "link": "https://www.espn.com/cricket/story/_/id/50878655/karnataka-shreyanka-patil-scores-most-runs-in-women-list-cricket-senior-women-one-day-trophy",
-   "published": "2026-12-25T16:11:36Z",
-   "source": "ESPN",
-   "sport": "cricket",
-   "sportLabel": "Cricket"
-  },
-  {
-   "title": "'First Take' crew criticizes Sirianni after Ertz doesn't get Eagles' record",
-   "summary": "'First Take' crew criticizes Sirianni after Ertz doesn't get Eagles' record",
-   "link": "https://www.espn.com/video/clip/_/id/50878577/first-take-crew-criticizes-sirianni-ertz-get-eagles-record",
-   "published": "2026-12-25T16:01:50Z",
-   "source": "ESPN",
-   "sport": "nfl",
-   "sportLabel": "NFL"
-  },
-  {
-   "title": "Why Tannenbaum, Whitner expect Chiefs to be one-and-done in playoffs",
-   "summary": "Why Tannenbaum, Whitner expect Chiefs to be one-and-done in playoffs",
-   "link": "https://www.espn.com/video/clip/_/id/50878404/why-tannenbaum-whitner-expect-chiefs-one-done-playoffs",
-   "published": "2026-12-25T14:57:02Z",
-   "source": "ESPN",
-   "sport": "nfl",
-   "sportLabel": "NFL"
-  },
-  {
-   "title": "South Africa bank on T20I pedigree to challenge strong India",
-   "summary": "South Africa have had ample T20I success this year and will be challenged by India, who have excelled under Mandhana",
-   "link": "http://www.espn.com/cricket/series/24559/preview/1548868/south-africa-women-vs-india-women-1st-t20i-24559",
-   "published": "2026-12-25T14:49:18Z",
-   "source": "ESPN",
-   "sport": "cricket",
-   "sportLabel": "Cricket"
-  },
-  {
-   "title": "How sustainable is Lakers' early-season success?",
-   "summary": "How sustainable is Lakers' early-season success?",
-   "link": "https://www.espn.com/video/clip/_/id/50878316/how-sustainable-lakers-early-season-success",
-   "published": "2026-12-25T14:23:27Z",
-   "source": "ESPN",
-   "sport": "nba",
-   "sportLabel": "NBA"
-  },
-  {
-   "title": "Why did KAT's Knicks extension come together now?",
-   "summary": "Why did KAT's Knicks extension come together now?",
-   "link": "https://www.espn.com/video/clip/_/id/50878224/why-did-kat-knicks-extension-come-together-now",
-   "published": "2026-12-25T13:56:03Z",
-   "source": "ESPN",
-   "sport": "nba",
-   "sportLabel": "NBA"
-  },
-  {
-   "title": "Fantasy football rankings for Week 16: Tight end",
-   "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-   "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50854954/nfl-fantasy-football-rankings-2026-te-tight-end",
-   "published": "2026-12-25T13:50:41Z",
-   "source": "ESPN",
-   "sport": "nfl",
-   "sportLabel": "NFL"
-  },
-  {
-   "title": "Fantasy football rankings for Week 16: Wide receiver",
-   "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-   "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850471/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
-   "published": "2026-12-25T13:49:53Z",
-   "source": "ESPN",
-   "sport": "nfl",
-   "sportLabel": "NFL"
-  },
-  {
-   "title": "Fantasy football rankings for Week 16: Running back",
-   "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-   "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850321/nfl-fantasy-football-rankings-2026-rb-running-back",
-   "published": "2026-12-25T13:48:57Z",
-   "source": "ESPN",
-   "sport": "nfl",
-   "sportLabel": "NFL"
-  },
-  {
-   "title": "Fantasy football flex and superflex rankings for Week 16",
-   "summary": "Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
-   "link": "https://www.espn.com/fantasy/football/story/_/id/50850544/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
-   "published": "2026-12-25T13:44:15Z",
-   "source": "ESPN",
-   "sport": "nfl",
-   "sportLabel": "NFL"
-  },
-  {
-   "title": "Fantasy football rankings Week 16: PPR and superflex",
-   "summary": "Weekly composite ranks for each position in PPR and IDP formats, as well as Eric Karabell's superflex ranks.",
-   "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26main-49797082/fantasy-football-rankings-2026-qb-rb-wr-te-dst",
-   "published": "2026-12-25T13:43:02Z",
-   "source": "ESPN",
-   "sport": "nfl",
-   "sportLabel": "NFL"
-  },
-  {
-   "title": "Fantasy football rankings for Week 16: D/ST",
-   "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-   "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50855167/nfl-fantasy-football-rankings-2026-dst-defense",
-   "published": "2026-12-25T13:41:47Z",
-   "source": "ESPN",
-   "sport": "nfl",
-   "sportLabel": "NFL"
-  },
-  {
-   "title": "'Probably more resilience and character' - Latham reflects on 100-Test journey",
-   "summary": "\"To be sitting here now on the verge of 100 games is obviously really special and something I'm extremely proud of,\" he says",
-   "link": "https://www.espn.com/cricket/story/_/id/50876986/resilience-character-key-100-test-journey",
-   "published": "2026-12-25T13:05:52Z",
-   "source": "ESPN",
-   "sport": "cricket",
-   "sportLabel": "Cricket"
-  },
-  {
-   "title": "NBA awards watch: The latest on the MVP, Rookie of the Year and other races",
-   "summary": "Andre Snellings looks at the updated odds and explains which bets to make and which to avoid.",
-   "link": "https://www.espn.com/espn/betting/story/_/id/50868971/nba-awards-watch-mvp-rookie-year-2026-2027",
-   "published": "2026-12-25T12:40:28Z",
-   "source": "ESPN",
-   "sport": "nba",
-   "sportLabel": "NBA"
-  },
-  {
-   "title": "Transfer rumors, news: Arsenal eye loan move for Real Madrid's Vinícius Júnior",
-   "summary": "Real Madrid winger Vinícius Júnior could leave on loan in January, which has Arsenal interested again. Transfer Talk has the latest.",
-   "link": "https://www.espn.com/soccer/story/_/id/50877559/transfer-rumors-news-arsenal-eye-vinicius-real-madrid",
-   "published": "2026-12-25T11:27:06Z",
-   "source": "ESPN",
-   "sport": "football",
-   "sportLabel": "Football"
-  },
-  {
-   "title": "Can upbeat England breach South Africa's fortress?",
-   "summary": "South Africa have won 25 out of 31 Tests at SuperSport Park, with three draws and three defeats - the most recent of which came against India in 2021",
-   "link": "http://www.espn.com/cricket/series/19430/preview/1525672/south-africa-vs-england-2nd-test-19430",
-   "published": "2026-12-25T09:38:59Z",
-   "source": "ESPN",
-   "sport": "cricket",
-   "sportLabel": "Cricket"
-  },
-  {
-   "title": "Chawinga to Vozinha - The 12 players who defined African football in 2026",
-   "summary": "These aren't the continent's finest players of 2026, or the most successful, but their individual stories, considered alongside one another, tell the story of the African football year.",
-   "link": "https://www.espn.com/espn/story/_/id/50865171/chawinga-vozinha-12-players-defined-african-football-2026",
-   "published": "2026-12-25T09:24:28Z",
-   "source": "ESPN",
-   "sport": "football",
-   "sportLabel": "Football"
-  },
-  {
-   "title": "Beyond Diomande - ESPN predicts Africa's 12 breakout stars in 2027",
-   "summary": "With AFCON and the FIFA Women's World Cup ahead, ESPN's Ed Dove looks ahead and picks 12 players across African football who could enjoy transformative years in 2027.",
-   "link": "https://www.espn.com/espn/story/_/id/50871577/beyond-diomande-espn-predicts-africa-12-breakout-stars-2027",
-   "published": "2026-12-25T09:23:42Z",
-   "source": "ESPN",
-   "sport": "football",
-   "sportLabel": "Football"
-  },
-  {
-   "title": "With Mofokeng and Mbokazi gone, who will take South Africa's PSL by storm in 2027?",
-   "summary": "ESPN has selected five youngsters who we believe, by the end of 2027, will have gone from emerging talents to established stars in South Africa's PSL.",
-   "link": "https://www.espn.com/espn/story/_/id/50855596/relebohile-mofokeng-mbekezeli-mbokazi-psl-south-africa-2027",
-   "published": "2026-12-25T09:23:14Z",
-   "source": "ESPN",
-   "sport": "football",
-   "sportLabel": "Football"
-  },
-  {
-   "title": "Nigerian football needs saving, so here are five ways the NFF can do that",
-   "summary": "The appointment of a Normalization Committee by FIFA presents Nigerian football with perhaps the biggest opportunity ever to address a lot of the structural problems that have plagued the country's the game.",
-   "link": "https://www.espn.com/espn/story/_/id/50871895/nigerian-football-needs-saving-here-five-ways-nff-do-that",
-   "published": "2026-12-25T09:22:41Z",
-   "source": "ESPN",
-   "sport": "football",
-   "sportLabel": "Football"
-  },
-  {
-   "title": "Asa Tribe ruled out of South Africa tour after eye operation",
-   "summary": "Jamie Smith is likely to slot back into the XI at No. 3 while Jordon Cox will keep the gloves and stay at No. 7 for the second Test",
-   "link": "https://www.espn.com/cricket/story/_/id/50877670/sa-vs-eng-2nd-test-asa-tribe-ruled-south-africa-tour-eye-operation",
-   "published": "2026-12-25T09:12:15Z",
-   "source": "ESPN",
-   "sport": "cricket",
-   "sportLabel": "Cricket"
-  },
-  {
-   "title": "Bruins bring losing streak into home matchup against the Islanders",
-   "summary": "New York Islanders (18-12-7, in the Metropolitan Division) vs. Boston Bruins (19-17-1, in the Atlantic Division)",
-   "link": "http://www.espn.com/nhl/preview?gameId=401892995",
-   "published": "2026-12-25T09:11:44Z",
-   "source": "ESPN",
-   "sport": "hockey",
-   "sportLabel": "Hockey"
-  },
-  {
-   "title": "Predators play the Red Wings, look to break home skid",
-   "summary": "Detroit Red Wings (14-18-5, in the Atlantic Division) vs. Nashville Predators (19-10-8, in the Central Division)",
-   "link": "http://www.espn.com/nhl/preview?gameId=401893000",
-   "published": "2026-12-25T09:11:43Z",
-   "source": "ESPN",
-   "sport": "hockey",
-   "sportLabel": "Hockey"
-  },
-  {
-   "title": "Jets take on the Wild after shootout victory",
-   "summary": "Winnipeg Jets (19-15-5, in the Central Division) vs. Minnesota Wild (24-8-7, in the Central Division)",
-   "link": "http://www.espn.com/nhl/preview?gameId=401893001",
-   "published": "2026-12-25T09:11:41Z",
-   "source": "ESPN",
-   "sport": "hockey",
-   "sportLabel": "Hockey"
-  },
-  {
-   "title": "Kings host the Mammoth after Kempe's hat trick",
-   "summary": "Utah Mammoth (20-14-5, in the Central Division) vs. Los Angeles Kings (15-17-3, in the Pacific Division)",
-   "link": "http://www.espn.com/nhl/preview?gameId=401893003",
-   "published": "2026-12-25T09:11:40Z",
-   "source": "ESPN",
-   "sport": "hockey",
-   "sportLabel": "Hockey"
-  },
-  {
-   "title": "Maple Leafs take losing streak into matchup with the Canadiens",
-   "summary": "Toronto Maple Leafs (12-21-6, in the Atlantic Division) vs. Montreal Canadiens (18-12-8, in the Atlantic Division)",
-   "link": "http://www.espn.com/nhl/preview?gameId=401892997",
-   "published": "2026-12-25T09:11:39Z",
-   "source": "ESPN",
-   "sport": "hockey",
-   "sportLabel": "Hockey"
-  },
-  {
-   "title": "Flames bring losing streak into home matchup against the Canucks",
-   "summary": "Vancouver Canucks (8-29-2, in the Pacific Division) vs. Calgary Flames (14-20-4, in the Pacific Division)",
-   "link": "http://www.espn.com/nhl/preview?gameId=401893002",
-   "published": "2026-12-25T09:11:38Z",
-   "source": "ESPN",
-   "sport": "hockey",
-   "sportLabel": "Hockey"
-  },
-  {
-   "title": "Sharks host the Golden Knights after Sherwood's 2-goal game",
-   "summary": "Vegas Golden Knights (20-9-9, in the Pacific Division) vs. San Jose Sharks (19-18-3, in the Pacific Division)",
-   "link": "http://www.espn.com/nhl/preview?gameId=401893004",
-   "published": "2026-12-25T09:11:37Z",
-   "source": "ESPN",
-   "sport": "hockey",
-   "sportLabel": "Hockey"
-  },
-  {
-   "title": "Blue Jackets bring 4-game win streak into matchup against the Capitals",
-   "summary": "Columbus Blue Jackets (18-17-1, in the Metropolitan Division) vs. Washington Capitals (19-15, in the Metropolitan Division)",
-   "link": "http://www.espn.com/nhl/preview?gameId=401892998",
-   "published": "2026-12-25T09:11:36Z",
-   "source": "ESPN",
-   "sport": "hockey",
-   "sportLabel": "Hockey"
-  },
-  {
-   "title": "Buffalo looks to keep win streak going, hosts New Jersey",
-   "summary": "New Jersey Devils (27-11, in the Metropolitan Division) vs. Buffalo Sabres (19-13-5, in the Atlantic Division)",
-   "link": "http://www.espn.com/nhl/preview?gameId=401892996",
-   "published": "2026-12-25T09:11:34Z",
-   "source": "ESPN",
-   "sport": "hockey",
-   "sportLabel": "Hockey"
-  },
-  {
-   "title": "Florida faces Tampa Bay in Atlantic Division action",
-   "summary": "Tampa Bay Lightning (20-12-5, in the Atlantic Division) vs. Florida Panthers (21-11-5, in the Atlantic Division)",
-   "link": "http://www.espn.com/nhl/preview?gameId=401892994",
-   "published": "2026-12-25T09:11:33Z",
-   "source": "ESPN",
-   "sport": "hockey",
-   "sportLabel": "Hockey"
-  },
-  {
-   "title": "Hurricanes play the Penguins, look to extend home win streak",
-   "summary": "Pittsburgh Penguins (15-19-3, in the Metropolitan Division) vs. Carolina Hurricanes (27-6-3, in the Metropolitan Division)",
-   "link": "http://www.espn.com/nhl/preview?gameId=401892999",
-   "published": "2026-12-25T09:11:32Z",
-   "source": "ESPN",
-   "sport": "hockey",
-   "sportLabel": "Hockey"
-  },
-  {
-   "title": "Archer sees no need to wobble, as England's quicks begin to gel",
-   "summary": "Fast bowler brings his own attributes to the table, as he relishes his senior status within the squad",
-   "link": "https://www.espn.com/cricket/story/_/id/50877648/jofra-archer-sees-no-need-wobble-england-quicks-begin-gel",
-   "published": "2026-12-25T09:06:44Z",
-   "source": "ESPN",
-   "sport": "cricket",
-   "sportLabel": "Cricket"
-  },
-  {
-   "title": "Not only football - Nigerian sport in general had a terrible 2026, with few highlights",
-   "summary": "When Nigeria's football descends into the doldrums, it tends to take the rest of the country's sport along for the unwanted ride.",
-   "link": "https://www.espn.com/espn/story/_/id/50872165/not-only-football-nigerian-sport-general-had-terrible-2026-highlights",
-   "published": "2026-12-25T09:05:31Z",
-   "source": "ESPN",
-   "sport": "football",
-   "sportLabel": "Football"
-  },
-  {
-   "title": "ESPN FC Women's Rank: Top 50 soccer players of 2026",
-   "summary": "With just six months until the Women's World Cup, we rank the world's best players with help from an expert voting panel of renowned coaches, sporting directors and analysts.",
-   "link": "https://www.espn.com/soccer/story/_/id/50650340/rank-best-50-women-soccer-players-world-cup-2026",
-   "published": "2026-12-25T08:37:17Z",
-   "source": "ESPN",
-   "sport": "football",
-   "sportLabel": "Football"
-  },
-  {
-   "title": "Roberto Martínez is a risky USMNT coach hire for these three reasons",
-   "summary": "If Martinez is going to be a successful USMNT coach, he'll need do three things we've never seen him do before.",
-   "link": "https://www.espn.com/soccer/story/_/id/50869812/usmnt-coach-roberto-martnez-risky-analysis-portugal",
-   "published": "2026-12-25T08:35:13Z",
-   "source": "ESPN",
-   "sport": "football",
-   "sportLabel": "Football"
-  },
-  {
-   "title": "ESPN FC's favorite home, away and third kits from Premier League clubs",
-   "summary": "We voted on our favorite home, away and third kits from the biggest Premier League clubs to come up with ESPN's favorite shirts.",
-   "link": "https://www.espn.com/soccer/story/_/id/50838019/espn-fc-favorite-premier-league-kits",
-   "published": "2026-12-25T08:26:15Z",
-   "source": "ESPN",
-   "sport": "football",
-   "sportLabel": "Football"
-  },
-  {
-   "title": "Who will be Ferrari's next F1 boss? Rivola, Horner and the leading candidates",
-   "summary": "From MotoGP champion Massimo Rivola to former Red Bull chief Christian Horner, ESPN assesses the contenders to replace Fred Vasseur at Ferrari.",
-   "link": "https://www.espn.com/f1/story/_/id/50810720/ferrari-contenders-fred-vasseur-christian-horner",
-   "published": "2026-12-25T07:59:41Z",
-   "source": "ESPN",
-   "sport": "f1",
-   "sportLabel": "Formula 1"
-  },
-  {
-   "title": "Man United bottom at Christmas: Here are the 12% escapees who didn't go down",
-   "summary": "Manchester United will spend Christmas bottom of the table -- something that has resulted in relegation in 30 of the 34 Premier League seasons to date.",
-   "link": "https://www.espn.com/soccer/story/_/id/50841051/man-united-premier-league-relegation-survival-mauricio-pochettino",
-   "published": "2026-12-25T07:51:48Z",
-   "source": "ESPN",
-   "sport": "football",
-   "sportLabel": "Football"
-  },
-  {
-   "title": "Which Premier League players are banned for Boxing Day?",
-   "summary": "This Christmas, there are a few Premier League players that will be getting an extra chunk of time off -- although they would probably prefer to be on the pitch.",
-   "link": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
-   "published": "2026-12-25T07:51:27Z",
-   "source": "ESPN",
-   "sport": "football",
-   "sportLabel": "Football"
-  },
-  {
-   "title": "New Orleans faces Brooklyn, seeks to end 6-game slide",
-   "summary": "New Orleans Pelicans (8-24, 13th in the Western Conference) vs. Brooklyn Nets (11-19, 13th in the Eastern Conference)",
-   "link": "http://www.espn.com/nba/preview?gameId=401910190",
-   "published": "2026-12-25T07:03:39Z",
-   "source": "ESPN",
-   "sport": "nba",
-   "sportLabel": "NBA"
-  },
-  {
-   "title": "Dallas faces Phoenix, looks for 4th straight win",
-   "summary": "Phoenix Suns (15-15, 11th in the Western Conference) vs. Dallas Mavericks (18-11, sixth in the Western Conference)",
-   "link": "http://www.espn.com/nba/preview?gameId=401910193",
-   "published": "2026-12-25T07:03:38Z",
-   "source": "ESPN",
-   "sport": "nba",
-   "sportLabel": "NBA"
-  },
-  {
-   "title": "Thompson, Pistons to visit Giddey, Bulls",
-   "summary": "Detroit Pistons (17-13, fifth in the Eastern Conference) vs. Chicago Bulls (13-17, ninth in the Eastern Conference)",
-   "link": "http://www.espn.com/nba/preview?gameId=401910192",
-   "published": "2026-12-25T07:03:37Z",
-   "source": "ESPN",
-   "sport": "nba",
-   "sportLabel": "NBA"
-  },
-  {
-   "title": "Centurion's green mamba ready to bite as SA weigh all-pace attack",
-   "summary": "South Africa are considering an all-pace attack for Centurion, which has been favourable for quicks since a flat surface against India in 2018",
-   "link": "https://www.espn.com/cricket/story/_/id/50877376/sa-vs-eng-green-mamba-await-south-africa-quicks-supersport-park",
-   "published": "2026-12-25T06:45:55Z",
-   "source": "ESPN",
-   "sport": "cricket",
-   "sportLabel": "Cricket"
-  },
-  {
-   "title": "Sri Lanka's experimentation needs a method, not more madness",
-   "summary": "Dropping Nissanka, underutilising Viyaskanth and sacrificing batting depth exposed Sri Lanka's tactical missteps in Cuttack",
-   "link": "https://www.espn.com/cricket/story/_/id/50877229/sri-lanka-experimentation-needs-method-not-more-madness",
-   "published": "2026-12-25T05:57:01Z",
-   "source": "ESPN",
-   "sport": "cricket",
-   "sportLabel": "Cricket"
-  },
-  {
-   "title": "Kishan shines with his street-smartness in a prolific T20I year",
-   "summary": "Ishan Kishan realised that slogging was not the way to go on a moist Cuttack track so he focused on keeping his shape to play \"good\" shots",
-   "link": "https://www.espn.com/cricket/story/_/id/50876887/ind-vs-sl-2nd-t20i-ishan-kishan-shines-street-smartness-prolific-t20i-year",
-   "published": "2026-12-25T04:10:34Z",
-   "source": "ESPN",
-   "sport": "cricket",
-   "sportLabel": "Cricket"
-  },
-  {
-   "title": "MCG could be a defining Test for New Zealand, and Australia",
-   "summary": "The visitors are a win away from just their second series win in Australia but the home side welcome back Pat Cummins and Josh Hazlewood among four changes",
-   "link": "http://www.espn.com/cricket/series/19430/preview/1528713/australia-vs-new-zealand-3rd-test-19430",
-   "published": "2026-12-25T02:15:33Z",
-   "source": "ESPN",
-   "sport": "cricket",
-   "sportLabel": "Cricket"
-  },
-  {
-   "title": "Fight results: Doumbe stops Paul, Cameron retains titles against Mayer",
-   "summary": "Cedric Doumbe delivered a spectacular sixth-round knockout of Jake Paul in a potential KO of the year contender. Relive all the action.",
-   "link": "https://www.espn.com/boxing/story/_/id/50861824/jake-paul-cedric-doumbe-live-updates-results-analysis",
-   "published": "2026-12-24T23:51:51+00:00",
+   "title": "Jake Paul vows to return after loss: 'Back to the drawing board'",
+   "summary": "Jake Paul said he will come back stronger and insisted Thursday's knockout defeat to Cédric Doumbé will not define him.",
+   "link": "https://www.espn.com/boxing/story/_/id/50878595/jake-paul-cedric-doumbe-knockout",
+   "published": "2026-12-25T16:24:41+00:00",
    "source": "ESPN",
    "sport": "boxing",
    "sportLabel": "Boxing"
@@ -527,16 +311,70 @@
    "title": "Jake Paul knocked out cold by Doumbe, casting doubt on his boxing future",
    "summary": "Jake Paul, back in the ring for the first time since his knockout loss to Anthony Joshua, suffered a vicious one-punch KO at the hands of French kickboxing veteran Cedric Doumbe.",
    "link": "https://www.espn.com/boxing/story/_/id/50875440/jake-paul-knocked-cedric-doumbe-second-straight-ko-loss",
-   "published": "2026-12-24T23:51:50+00:00",
+   "published": "2026-12-25T14:35:19+00:00",
    "source": "ESPN",
    "sport": "boxing",
    "sportLabel": "Boxing"
   },
   {
+   "title": "Hiring Martínez as USMNT coach is a big risk for these three reasons",
+   "summary": "If Martinez is going to be a successful USMNT coach, he'll need do three things we've never seen him do before.",
+   "link": "https://www.espn.com/soccer/story/_/id/50869812/usmnt-coach-roberto-martnez-risky-analysis-portugal",
+   "published": "2026-12-25T12:47:28+00:00",
+   "source": "ESPN",
+   "sport": "football",
+   "sportLabel": "Football"
+  },
+  {
+   "title": "Who will be Ferrari's next F1 boss? MotoGP mastermind, Horner and other leading candidates",
+   "summary": "From MotoGP champion Massimo Rivola to former Red Bull chief Christian Horner, ESPN assesses the contenders to replace Fred Vasseur at Ferrari.",
+   "link": "https://www.espn.com/f1/story/_/id/50810720/ferrari-contenders-fred-vasseur-christian-horner",
+   "published": "2026-12-25T09:22:00+00:00",
+   "source": "ESPN",
+   "sport": "f1",
+   "sportLabel": "Formula 1"
+  },
+  {
+   "title": "Ferrari want harmony and humility from next F1 boss. So, no Christian Horner?",
+   "summary": "Ferrari's CEO has given no indication on who Fred Vasseur's replacement will be. Christian Horner, or someone else?",
+   "link": "https://www.espn.com/f1/story/_/id/50809147/ferrari-next-f1-boss-christian-horner",
+   "published": "2026-12-25T09:22:00+00:00",
+   "source": "ESPN",
+   "sport": "f1",
+   "sportLabel": "Formula 1"
+  },
+  {
+   "title": "Transfer rumors, news: Arsenal eye Vinícius Júnior loan move",
+   "summary": "Real Madrid winger Vinícius Júnior could leave on loan in January, which has Arsenal interested again. Transfer Talk has the latest.",
+   "link": "https://www.espn.com/soccer/story/_/id/50877559/transfer-rumors-news-arsenal-eye-vinicius-real-madrid",
+   "published": "2026-12-25T08:38:12+00:00",
+   "source": "ESPN",
+   "sport": "football",
+   "sportLabel": "Football"
+  },
+  {
    "title": "Ryan Garcia, Francis Ngannou react to Jake Paul's KO loss to Cedric Doumbe",
    "summary": "Combat sports stars react to Jake Paul's second consecutive knockout loss.",
    "link": "https://www.espn.com/boxing/story/_/id/50875521/garcia-ngannou-react-jake-paul-ko-loss-cedric-doumbe",
-   "published": "2026-12-24T23:51:50+00:00",
+   "published": "2026-12-25T02:48:17+00:00",
+   "source": "ESPN",
+   "sport": "boxing",
+   "sportLabel": "Boxing"
+  },
+  {
+   "title": "Jake Paul tested his limits in boxing, now he's going back to his YouTube roots",
+   "summary": "Jake Paul blurred the line between YouTuber and boxer. Now, after a second KO loss, he's going back to his roots.",
+   "link": "https://www.espn.com/boxing/story/_/id/50875609/jake-paul-boxing-ko-loss-youtube",
+   "published": "2026-12-25T01:31:48+00:00",
+   "source": "ESPN",
+   "sport": "boxing",
+   "sportLabel": "Boxing"
+  },
+  {
+   "title": "Fight results: Doumbe stops Paul, Cameron retains titles against Mayer",
+   "summary": "Cedric Doumbe delivered a spectacular sixth-round knockout of Jake Paul in a potential KO of the year contender. Relive all the action.",
+   "link": "https://www.espn.com/boxing/story/_/id/50861824/jake-paul-cedric-doumbe-live-updates-results-analysis",
+   "published": "2026-12-25T01:31:48+00:00",
    "source": "ESPN",
    "sport": "boxing",
    "sportLabel": "Boxing"
@@ -560,40 +398,58 @@
    "sportLabel": "Boxing"
   },
   {
-   "title": "Enzo Maresca: Man City need to recover early-season form to challenge for trophies",
-   "summary": "Manchester City manager Enzo Maresca admits his side need to rediscover their early-season consistency if they are to challenge for honours.",
-   "link": "https://www.espn.com/soccer/story/_/id/50875022/enzo-maresca-man-city-recover-form-challenge-arsenal",
-   "published": "2026-12-24T21:30:26Z",
+   "title": "Inside one of the fastest Achilles recoveries in NBA history",
+   "summary": "Wolves guard Donte DiVincenzo is set to return only eight months after crumbling to the court because of a torn Achilles. This is the story of how he fast-tracked his recovery -- and just in time.",
+   "link": "https://www.espn.com/nba/story/_/id/50868864/minnesota-timberwolves-donte-divincenzo-achilles-nba",
+   "published": "2026-12-24T20:58:49+00:00",
+   "source": "ESPN",
+   "sport": "nba",
+   "sportLabel": "NBA"
+  },
+  {
+   "title": "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
+   "summary": "Is there any team hotter in world soccer right now than Real Madrid? Bill Connelly crunches the numbers to tell us the most in-form European teams over Christmas.",
+   "link": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona",
+   "published": "2026-12-24T18:56:38+00:00",
    "source": "ESPN",
    "sport": "football",
    "sportLabel": "Football"
   },
   {
-   "title": "Jack Draper out of Australian Open, to miss fifth grand slam in a row",
+   "title": "Draper out of Australian Open, to miss fifth grand slam in a row",
    "summary": "Jack Draper will miss a fifth grand slam tournament in a row after deciding not to compete in the Australian Open.",
    "link": "https://www.espn.com/tennis/story/_/id/50874497/jack-draper-australian-open-injury-grand-slam",
-   "published": "2026-12-24T18:44:48Z",
+   "published": "2026-12-24T18:44:48+00:00",
    "source": "ESPN",
    "sport": "tennis",
    "sportLabel": "Tennis"
   },
   {
-   "title": "Marsh on PSL deal: 'Commercially, it's an amazing opportunity for me and my family'",
-   "summary": "\"We have got a couple of big World Cups and the Olympics, which I want to take part in. When you work back from those, you start making decisions\"",
-   "link": "https://www.espn.com/cricket/story/_/id/50874392/mitchell-marsh-psl-deal-commercially-amazing-opportunity-my-family",
-   "published": "2026-12-24T17:55:30Z",
+   "title": "Sinckler signs with Saracens, eligible for England's RWC campaign",
+   "summary": "Kyle Sinckler has signed with Saracens and will therefore be eligible to be selected for England's Rugby World Cup campaign next year.",
+   "link": "https://www.espn.com/rugby/story/_/id/50873006/kyle-sinckler-saracens-england-rugby",
+   "published": "2026-12-24T14:44:43+00:00",
    "source": "ESPN",
-   "sport": "cricket",
-   "sportLabel": "Cricket"
+   "sport": "rugby",
+   "sportLabel": "Rugby"
   },
   {
-   "title": "Stats: Tom Latham at 100 - New Zealand's most prolific Test opener",
-   "summary": "Latham will be only the seventh New Zealand player to reach 100 Tests",
-   "link": "https://www.espn.com/cricket/story/_/id/50874111/stats-tom-latham-100-new-zealand-most-prolific-test-opener",
-   "published": "2026-12-24T16:42:18Z",
+   "title": "Third TGL season starts Sunday with Woods, McIlroy and others in action",
+   "summary": "The season opens with Boston Common Golf vs. Motor City GC (1 p.m. ET, ESPN), followed by Jupiter Links GC vs. Los Angeles GC (3 p.m. ET, ABC).",
+   "link": "https://www.espn.com/golf/story/_/id/50858957/third-tgl-season-tiger-woods-rory-mcilroy-others-action",
+   "published": "2026-12-24T12:17:46+00:00",
    "source": "ESPN",
-   "sport": "cricket",
-   "sportLabel": "Cricket"
+   "sport": "golf",
+   "sportLabel": "Golf"
+  },
+  {
+   "title": "Wilson clutch again to lead New York to 1st WTGL title",
+   "summary": "New York won the inaugural WTGL title over Motor City behind a clutch putt by Yana Wilson and Rose Zhang's drive onto the green at No. 14.",
+   "link": "https://www.espn.com/golf/story/_/id/50870653/yana-wilson-clutch-again-lead-new-york-first-wtgl-title",
+   "published": "2026-12-24T04:11:49+00:00",
+   "source": "ESPN",
+   "sport": "golf",
+   "sportLabel": "Golf"
   },
   {
    "title": "Mayweather-Floyd fight on Jan. 2 closer to reality after judge's ruling",
@@ -605,28 +461,109 @@
    "sportLabel": "Boxing"
   },
   {
+   "title": "A new coach? A new arena? A hamster wheel? Wyshynski gives gifts to all 32 NHL teams",
+   "summary": "It's the time of year to brighten spirits and be merry. We take the stress out of shopping for your favorite team.",
+   "link": "https://www.espn.com/nhl/story/_/id/50862846/nhl-2026-27-all-32-teams-players-projections-trades-holiday-break",
+   "published": "2026-12-24T02:13:35+00:00",
+   "source": "ESPN",
+   "sport": "hockey",
+   "sportLabel": "Hockey"
+  },
+  {
+   "title": "Schaefer's 2 goals in 2 shifts for Islanders sets multiple defenseman marks",
+   "summary": "Islanders 19-year-old star Matthew Schaefer scored two goals on his first two shifts, setting several records for a defenseman in the process.",
+   "link": "https://www.espn.com/nhl/story/_/id/50864675/islanders-teen-schaefer-2-goals-2-shifts-sets-records",
+   "published": "2026-12-24T02:13:29+00:00",
+   "source": "ESPN",
+   "sport": "hockey",
+   "sportLabel": "Hockey"
+  },
+  {
+   "title": "U.S., Canada to wear generic jerseys at world junior championship",
+   "summary": "The U.S. and Canada are set to wear generic jerseys at the upcoming world juniors because of an ongoing dispute with the International Ice Hockey Federation over commercial rights.",
+   "link": "https://www.espn.com/olympics/story/_/id/50861583/us-canada-wear-generic-jerseys-world-juniors",
+   "published": "2026-12-24T02:13:29+00:00",
+   "source": "ESPN",
+   "sport": "hockey",
+   "sportLabel": "Hockey"
+  },
+  {
+   "title": "Rangers' Kartye agrees to four-year extension",
+   "summary": "Tye Kartye, one of the Rangers' leading scorers after being claimed off waivers in February, agreed to a 4-year extension, the team announced Tuesday.",
+   "link": "https://www.espn.com/nhl/story/_/id/50858473/rangers-forward-tye-kartye-agrees-4-year-extension",
+   "published": "2026-12-24T02:13:29+00:00",
+   "source": "ESPN",
+   "sport": "hockey",
+   "sportLabel": "Hockey"
+  },
+  {
+   "title": "Hiller benches Nylander after 'egregious' play, says Leafs' woes 'getting old'",
+   "summary": "Toronto coach Jim Hiller criticized the floundering Maple Leafs -- and star William Nylander -- after their latest loss Monday.",
+   "link": "https://www.espn.com/nhl/story/_/id/50852332/maple-leafs-jim-hiller-benches-william-nylander-error",
+   "published": "2026-12-24T02:13:29+00:00",
+   "source": "ESPN",
+   "sport": "hockey",
+   "sportLabel": "Hockey"
+  },
+  {
+   "title": "Ex-NHL goaltender Niemi, who helped end Blackhawks' Cup drought, dies at 43",
+   "summary": "Former NHL goaltender Antti Niemi, who backstopped the Blackhawks to their first Stanley Cup title in nearly five decades, has died at age 43.",
+   "link": "https://www.espn.com/nhl/story/_/id/50837060/former-nhl-goaltender-antti-niemi-dies-age-43",
+   "published": "2026-12-24T02:13:29+00:00",
+   "source": "ESPN",
+   "sport": "hockey",
+   "sportLabel": "Hockey"
+  },
+  {
+   "title": "🏆 NHL Awards Watch: Cole Hutson-mania has arrived",
+   "summary": "Our panel of PHWA voters identify their finalists for all the awards, with some tight races in a few spots.",
+   "link": "https://www.espn.com/nhl/story/_/id/50780742/2026-27-nhl-awards-watch-ranking-ballots-hart-norris-calder-vezina-selke",
+   "published": "2026-12-24T02:13:29+00:00",
+   "source": "ESPN",
+   "sport": "hockey",
+   "sportLabel": "Hockey"
+  },
+  {
+   "title": "Stars forward Robertson exits win in first period with lower-body injury",
+   "summary": "Stars forward Jason Robertson, the team's leading scorer with 19 goals and 45 points, left a 5-2 victory over the Flames late in the first period because of a lower-body injury.",
+   "link": "https://www.espn.com/nhl/story/_/id/50863951/stars-forward-robertson-exits-first-period-injury",
+   "published": "2026-12-24T02:13:28+00:00",
+   "source": "ESPN",
+   "sport": "hockey",
+   "sportLabel": "Hockey"
+  },
+  {
    "title": "Paris Olympics doubles gold medalist Peers to retire after Aussie Open",
    "summary": "Olympic doubles gold medalist John Peers said he plans to retire following the Australian Open after making one last attempt to add to his four Grand Slam doubles tennis titles.",
    "link": "https://www.espn.com/tennis/story/_/id/50870172/john-peers-paris-olympics-doubles-gold-medalist-retire",
-   "published": "2026-12-24T01:41:07Z",
+   "published": "2026-12-24T01:41:07+00:00",
    "source": "ESPN",
    "sport": "tennis",
    "sportLabel": "Tennis"
   },
   {
-   "title": "Tiger Woods to use exemption in '27, opening the door for more tournament play",
+   "title": "Tiger to use exemption in '27, opening the door for more tournament play",
    "summary": "Tiger Woods will use a career money exemption for the 2027 PGA Tour season, allowing him to preserve his eligibility and play in more tournaments if he chooses.",
    "link": "https://www.espn.com/golf/story/_/id/50868735/tiger-use-exemption-27-possibly-play-more-tournaments",
-   "published": "2026-12-23T21:54:54Z",
+   "published": "2026-12-23T21:54:54+00:00",
    "source": "ESPN",
    "sport": "golf",
    "sportLabel": "Golf"
   },
   {
-   "title": "Retired UFC star Dustin Poirier says he has 'irreversible damage' to his brain",
+   "title": "World Junior Championship preview: Top contenders, key players to watch",
+   "summary": "The tournament starts Friday, with the best under-20 players in hockey. Here are gold medal favorites and players set to break out.",
+   "link": "https://www.espn.com/nhl/story/_/id/50859053/2027-iihf-world-junior-championship-preview-top-players-teams-tournament-schedule",
+   "published": "2026-12-23T19:51:03+00:00",
+   "source": "ESPN",
+   "sport": "hockey",
+   "sportLabel": "Hockey"
+  },
+  {
+   "title": "Retired UFC star Poirier says he has 'irreversible damage' to his brain",
    "summary": "Retired UFC star Dustin Poirier says he has \"irreversible damage\" to his brain as a result of his MMA fighting career.",
    "link": "https://www.espn.com/mma/story/_/id/50867706/ex-ufc-star-poirier-says-irreversible-brain-damage",
-   "published": "2026-12-23T19:32:40Z",
+   "published": "2026-12-23T19:32:40+00:00",
    "source": "ESPN",
    "sport": "ufc",
    "sportLabel": "UFC"
@@ -635,10 +572,28 @@
    "title": "Connor and Lauren Kyle McDavid announce they're expecting their first child",
    "summary": "The McDavids shared a photo of Lauren's baby bump and an ultrasound in a joint Instagram post.",
    "link": "https://www.espn.com/nhl/story/_/id/50866845/connor-mcdavid-lauren-kyle-baby",
-   "published": "2026-12-23T16:07:14Z",
+   "published": "2026-12-23T15:56:14+00:00",
    "source": "ESPN",
    "sport": "hockey",
    "sportLabel": "Hockey"
+  },
+  {
+   "title": "Wilson, New York take down Motor City in feisty start to WTGL Finals",
+   "summary": "Yana Wilson made an 18-foot par putt for New York that closed out a 4-1 victory over Motor City in a feisty start to the WTGL Finals.",
+   "link": "https://www.espn.com/golf/story/_/id/50864231/new-york-beats-motor-city-take-lead-wtgl-finals",
+   "published": "2026-12-23T15:25:21+00:00",
+   "source": "ESPN",
+   "sport": "golf",
+   "sportLabel": "Golf"
+  },
+  {
+   "title": "2026 WTGL playoffs: Schedule, dates, where to watch",
+   "summary": "Which team will take home the inaugural WTGL title?",
+   "link": "https://www.espn.com/tgl/story/_/id/50819297/2026-wtgl-playoffs-schedule-dates-where-watch",
+   "published": "2026-12-23T13:57:51+00:00",
+   "source": "ESPN",
+   "sport": "golf",
+   "sportLabel": "Golf"
   },
   {
    "title": "Men's pound-for-pound rankings: Haney delivers statement as Foster makes debut",
@@ -653,7 +608,7 @@
    "title": "Were F1's 2026 rules a disaster? Or could they help shape the sport's future?",
    "summary": "F1's 2026 rules had countless critics, and they'll be phased out in little more than three years, but did they contain a silver lining for the sport?",
    "link": "https://www.espn.com/racing/f1/story/_/id/50849535/formula-1-2026-regulations",
-   "published": "2026-12-23T07:12:02Z",
+   "published": "2026-12-23T07:12:02+00:00",
    "source": "ESPN",
    "sport": "f1",
    "sportLabel": "Formula 1"
@@ -668,28 +623,37 @@
    "sportLabel": "Boxing"
   },
   {
-   "title": "Akira Santillan banned 7 years for doping, providing false medical evidence",
+   "title": "Santillan banned 7 years for doping, providing false medical evidence",
    "summary": "Japanese tennis player Akira Santillan has been banned for seven years after admitting to using a banned substance and providing false medical evidence.",
    "link": "https://www.espn.com/tennis/story/_/id/50858547/santillan-banned-7-years-doping-false-medical-evidence",
-   "published": "2026-12-22T15:57:51Z",
+   "published": "2026-12-22T15:57:51+00:00",
    "source": "ESPN",
    "sport": "tennis",
    "sportLabel": "Tennis"
   },
   {
-   "title": "'I was lucky I didn't lose my leg' - the rollercoaster career of Chantelle Cameron",
-   "summary": "Chantelle Cameron opens up on her career including defeat to Katie Taylor, missing out on the Olympics a brush with sepsis that almost saw her leg amputated.",
-   "link": "https://www.espn.com/boxing/story/_/id/50847430/chantelle-cameron-boxing-jake-paul-mvp",
-   "published": "2026-12-22T12:26:32+00:00",
+   "title": "WTGL final matchup set: New York Golf Club vs. Motor City Golf Club",
+   "summary": "New York and Detroit meet for the inaugural WTGL SoFi Cup starting Tuesday (8 p.m. ET, ESPN2).",
+   "link": "https://www.espn.com/golf/story/_/id/50849934/wtgl-sofi-cup-matchup-new-york-golf-club-vs-motor-city-golf-club",
+   "published": "2026-12-22T12:34:32+00:00",
    "source": "ESPN",
-   "sport": "boxing",
-   "sportLabel": "Boxing"
+   "sport": "golf",
+   "sportLabel": "Golf"
   },
   {
-   "title": "Dana White announces he has purchased international online casino, sportsbook",
+   "title": "Henderson beats Wie to lead Motor City to WTGL finals over Los Angeles",
+   "summary": "Motor City next faces New York in a best-of-three series that starts Tuesday in the SoFi Center.",
+   "link": "https://www.espn.com/golf/story/_/id/50854185/motor-city-beats-los-angeles-reach-wtgl-finals-new-york",
+   "published": "2026-12-22T03:47:30+00:00",
+   "source": "ESPN",
+   "sport": "golf",
+   "sportLabel": "Golf"
+  },
+  {
+   "title": "UFC CEO White announces he has purchased international online casino, sportsbook",
    "summary": "Dana White, president and CEO of the UFC, announced Monday that he has purchased Goated.com, an international online crypto casino and sportsbook.",
    "link": "https://www.espn.com/mma/story/_/id/50853372/ufc-ceo-dana-white-announces-purchased-online-casino",
-   "published": "2026-12-22T02:01:12Z",
+   "published": "2026-12-22T02:01:12+00:00",
    "source": "ESPN",
    "sport": "ufc",
    "sportLabel": "UFC"
@@ -698,25 +662,25 @@
    "title": "PGA Tour trims '27 fall schedule to 6 events ahead of new model in '28",
    "summary": "The PGA Tour's fall schedule has been trimmed down to six tournaments in 2027 before it transitions to its new model in 2028.",
    "link": "https://www.espn.com/golf/story/_/id/50849768/pga-tour-trims-fall-schedule-6-events-ahead-new-model",
-   "published": "2026-12-21T18:27:59Z",
+   "published": "2026-12-21T18:27:59+00:00",
    "source": "ESPN",
    "sport": "golf",
    "sportLabel": "Golf"
   },
   {
-   "title": "Colapinto thanks Tevez after 'fulfilling dream' of playing in farewell match",
+   "title": "Colapinto grateful to Tevez for helping him 'fulfil dream' in farewell match",
    "summary": "Franco Colapinto has thanked Carlos Tevez for allowing him to \"fulfill another dream\" after the Formula 1 driver participated in his farewell exhibition match.",
    "link": "https://www.espn.com/f1/story/_/id/50849380/franco-colapinto-carlos-tevez-exhibition-dream",
-   "published": "2026-12-21T18:22:36Z",
+   "published": "2026-12-21T18:22:36+00:00",
    "source": "ESPN",
    "sport": "f1",
    "sportLabel": "Formula 1"
   },
   {
-   "title": "F1 world champion Kimi Antonelli congratulated at Vatican by Pope Leo XIV",
+   "title": "F1 world champion Antonelli congratulated at Vatican by Pope Leo XIV",
    "summary": "Pope Leo XIV, a car aficionado known for taking lengthy road trips when he was younger and his love of all things automotive, met with Formula 1 champion Kimi Antonelli on Monday to congratulate him on his recent success.",
    "link": "https://www.espn.com/f1/story/_/id/50849441/f1-kimi-antonelli-pope-vatican",
-   "published": "2026-12-21T17:44:26Z",
+   "published": "2026-12-21T17:44:26+00:00",
    "source": "ESPN",
    "sport": "f1",
    "sportLabel": "Formula 1"
@@ -734,37 +698,46 @@
    "title": "Justin Gaethje, Kayla Harrison headline ESPN's 2026 MMA Awards",
    "summary": "The best fight, fighters, knockout, submission and more from MMA in 2026.",
    "link": "https://www.espn.com/mma/story/_/id/50842758/2026-mma-awards-justin-gaethje-kayla-harrison",
-   "published": "2026-12-21T15:37:45Z",
+   "published": "2026-12-21T15:44:44+00:00",
    "source": "ESPN",
    "sport": "ufc",
    "sportLabel": "UFC"
   },
   {
-   "title": "U.S. to host Billie Jean King Cup final 8 under multi-year deal starting in 2027",
+   "title": "U.S. to host Billie Jean King Cup final 8 starting in 2027",
    "summary": "Under a new multiyear deal, the U.S. has been selected to host the Billie Jean King Cup final eight tournament starting in 2027. A host city will be announced early next year.",
    "link": "https://www.espn.com/tennis/story/_/id/50848146/us-host-billie-jean-king-cup-final-8-starting-2027",
-   "published": "2026-12-21T13:56:49Z",
+   "published": "2026-12-21T13:56:49+00:00",
    "source": "ESPN",
    "sport": "tennis",
    "sportLabel": "Tennis"
   },
   {
-   "title": "David Duval and his son, Brady, win PNC Championship by 3 shots",
+   "title": "Power Rankings: A lucky or unlucky player for all 32 teams",
+   "summary": "Which players are due for a rebound -- or a downturn? Here's one for each club, plus the new 1-32 poll.",
+   "link": "https://www.espn.com/nhl/story/_/id/50810555/nhl-2026-27-power-rankings-top-teams-players-statistics-trends-projections",
+   "published": "2026-12-21T05:13:25+00:00",
+   "source": "ESPN",
+   "sport": "hockey",
+   "sportLabel": "Hockey"
+  },
+  {
+   "title": "Five logical trades that we'd love to see: Karlsson, Michkov, O'Reilly on the move",
+   "summary": "There have already been blockbuster deals this season. Here are a handful of others that make too much sense.",
+   "link": "https://www.espn.com/nhl/story/_/id/50813295/nhl-2026-27-trades-top-players-prospects-karlsson-michkov-oreilly-binnington",
+   "published": "2026-12-21T05:13:25+00:00",
+   "source": "ESPN",
+   "sport": "hockey",
+   "sportLabel": "Hockey"
+  },
+  {
+   "title": "Duval and son get 3-shot victory at PNC Championship",
    "summary": "David Duval teamed with son Brady in the scramble format and they delivered a three-shot victory in the PNC Championship on Sunday.",
    "link": "https://www.espn.com/golf/story/_/id/50842331/david-duval-son-brady-win-pnc-championship-3-shots",
-   "published": "2026-12-21T00:26:01Z",
+   "published": "2026-12-21T00:26:01+00:00",
    "source": "ESPN",
    "sport": "golf",
    "sportLabel": "Golf"
-  },
-  {
-   "title": "Mayweather, amid involuntary bankruptcy case, says he bet $1M on Paul to lose",
-   "summary": "Floyd Mayweather has placed a $1 million bet that Jake Paul will lose his upcoming fight on Christmas Eve.",
-   "link": "https://www.espn.com/boxing/story/_/id/50837451/floyd-mayweather-1m-jake-paul-cedric-doumbe",
-   "published": "2026-12-21T00:12:07+00:00",
-   "source": "ESPN",
-   "sport": "boxing",
-   "sportLabel": "Boxing"
   },
   {
    "title": "Jarrell Miller stops Tony Yoka with huge uppercut, on course for title shot",
@@ -776,46 +749,73 @@
    "sportLabel": "Boxing"
   },
   {
-   "title": "Roger Federer, retiring Stan Wawrinka team up for one last doubles win in Geneva",
-   "summary": "Roger Federer and Stan Wawrinka, who won Olympic gold together in 2008, beat Andy Murray and Gael Monfils 6-3, 6-2 in Wawrinka's farewell exhibition in Geneva.",
-   "link": "https://www.espn.com/tennis/story/_/id/50831531/roger-federer-stan-wawrinka-team-one-last-doubles-win",
-   "published": "2026-12-19T23:29:15Z",
-   "source": "ESPN",
-   "sport": "tennis",
-   "sportLabel": "Tennis"
-  },
-  {
-   "title": "Ferrari shaken by second senior exit after Fred Vasseur",
-   "summary": "Ferrari's head of track engineering, Matteo Togninalli, has left the team, marking the second big departure this week after the resignation of team principal Fred Vasseur on Monday.",
-   "link": "https://www.espn.com/f1/story/_/id/50817001/ferrari-matteo-togninalli-fred-vasseur",
-   "published": "2026-12-18T10:45:51Z",
-   "source": "ESPN",
-   "sport": "f1",
-   "sportLabel": "Formula 1"
-  },
-  {
-   "title": "Patrick Reed to make PGA Tour return at The American Express",
-   "summary": "Patrick Reed's PGA Tour return will come at The American Express next month.",
-   "link": "https://www.espn.com/golf/story/_/id/50814200/patrick-reed-make-pga-tour-return-american-express",
-   "published": "2026-12-18T02:20:53Z",
+   "title": "Tiger returns, Koepka debuts when TGL opens third season",
+   "summary": "Tiger Woods' return and Brooks Koepka's debut highlight the opening doubleheader of the third TGL season Dec. 27.",
+   "link": "https://www.espn.com/golf/story/_/id/50838066/tiger-woods-brooks-koepka-announced-tgl-season-opener",
+   "published": "2026-12-20T19:15:01+00:00",
    "source": "ESPN",
    "sport": "golf",
    "sportLabel": "Golf"
   },
   {
-   "title": "Lucas Mirtl, ex-agent of motocross stars Jett, Hunter Lawrence, found guilty",
+   "title": "Federer reunites with retiring Wawrinka for winning send-off in Geneva",
+   "summary": "Roger Federer and Stan Wawrinka, who won Olympic gold together in 2008, beat Andy Murray and Gael Monfils 6-3, 6-2 in Wawrinka's farewell exhibition in Geneva.",
+   "link": "https://www.espn.com/tennis/story/_/id/50831531/roger-federer-stan-wawrinka-team-one-last-doubles-win",
+   "published": "2026-12-19T23:29:15+00:00",
+   "source": "ESPN",
+   "sport": "tennis",
+   "sportLabel": "Tennis"
+  },
+  {
+   "title": "Rid of LIV, Koepka, Stenson return to play at PNC Championship in Orlando",
+   "summary": "The addition of two players formerly with LIV Golf, Brooks Koepka and Henrik Stenson, has heightened the 20-team field for the PNC Championship in Orlando, a 36-hole event for major champions and Players Championship winners and their child or parent.",
+   "link": "https://www.espn.com/golf/story/_/id/50821785/former-liv-players-koepka-stenson-playing-pnc-championship",
+   "published": "2026-12-19T00:45:43+00:00",
+   "source": "ESPN",
+   "sport": "golf",
+   "sportLabel": "Golf"
+  },
+  {
+   "title": "Ferrari rocked by second senior departure in a week as Togninalli leaves",
+   "summary": "Ferrari's head of track engineering, Matteo Togninalli, has left the team, marking the second big departure this week after the resignation of team principal Fred Vasseur on Monday.",
+   "link": "https://www.espn.com/f1/story/_/id/50817001/ferrari-matteo-togninalli-fred-vasseur",
+   "published": "2026-12-18T10:45:51+00:00",
+   "source": "ESPN",
+   "sport": "f1",
+   "sportLabel": "Formula 1"
+  },
+  {
+   "title": "Reed to make PGA Tour return at American Express",
+   "summary": "Patrick Reed's PGA Tour return will come at The American Express next month.",
+   "link": "https://www.espn.com/golf/story/_/id/50814200/patrick-reed-make-pga-tour-return-american-express",
+   "published": "2026-12-18T02:20:53+00:00",
+   "source": "ESPN",
+   "sport": "golf",
+   "sportLabel": "Golf"
+  },
+  {
+   "title": "Ex-agent of motocross stars Jett, Hunter Lawrence found guilty of wire fraud",
    "summary": "Lucas Mirtl, the former agent for Australian motocross stars Hunter and Jett Lawrence, was found guilty on all four counts of wire fraud Thursday.",
    "link": "https://www.espn.com/racing/story/_/id/50812360/jett-hunter-lawrence-agent-lucas-mirtl-trial-verdict",
-   "published": "2026-12-18T00:09:46Z",
+   "published": "2026-12-18T00:09:46+00:00",
    "source": "ESPN",
    "sport": "motorsport",
    "sportLabel": "Motorsport"
   },
   {
-   "title": "Ferrari want harmony and humility from next F1 boss. So, no Christian Horner?",
-   "summary": "Ferrari's CEO has given no indication on who Fred Vasseur's replacement will be. Christian Horner, or someone else?",
-   "link": "https://www.espn.com/f1/story/_/id/50809147/ferrari-next-f1-boss-christian-horner",
-   "published": "2026-12-17T16:52:35Z",
+   "title": "Fin Smith joins Pollock at Eddie Hearn's talent agency",
+   "summary": "England fly-half Fin Smith has signed with Eddie Hearn's Matchroom Talent Agency, it was announced Thursday.",
+   "link": "https://www.espn.com/rugby/story/_/id/50808500/fin-smith-eddie-hearn-boxing-rugby",
+   "published": "2026-12-17T19:34:27+00:00",
+   "source": "ESPN",
+   "sport": "rugby",
+   "sportLabel": "Rugby"
+  },
+  {
+   "title": "Why Vasseur quit Ferrari amid Hamilton, Leclerc tension -- and is Horner the answer?",
+   "summary": "Fred Vasseur's shock resignation from Ferrari raises two immediate questions -- why now, and is this the moment Formula 1's most frustrating team turns to Christian Horner?",
+   "link": "https://www.espn.com/f1/story/_/id/50779310/ferrari-fred-vasseur-christian-horner-why",
+   "published": "2026-12-17T17:23:28+00:00",
    "source": "ESPN",
    "sport": "f1",
    "sportLabel": "Formula 1"
@@ -824,106 +824,79 @@
    "title": "Connor Zilisch's rookie Cup campaign took him from prodigy to preaching patience",
    "summary": "Connor Zilisch was supposed to be NASCAR's next big thing, but a deflating rookie season forced the 20-year-old to grow up in a hurry.",
    "link": "https://www.espn.com/racing/nascar/story/_/id/50782797/connor-zilisch-nascar-rookie",
-   "published": "2026-12-17T15:07:39Z",
+   "published": "2026-12-17T15:07:39+00:00",
    "source": "ESPN",
    "sport": "motorsport",
    "sportLabel": "Motorsport"
   },
   {
-   "title": "Alistair Overeem to face fellow kickboxer Errol Zimmerman on Jake Paul undercard",
+   "title": "Ex-MMA champ Overeem to fight fellow kickboxer Zimmerman on Jake Paul undercard",
    "summary": "Alistair Overeem will face Errol Zimmerman on Dec. 24 in Dubai after his original opponent, Jimi Manuwa, was not medically cleared to compete.",
    "link": "https://www.espn.com/boxing/story/_/id/50808901/alistair-overeem-fight-errol-zimmerman-jake-paul-undercard",
-   "published": "2026-12-17T14:12:12Z",
+   "published": "2026-12-17T14:12:12+00:00",
    "source": "ESPN",
    "sport": "ufc",
    "sportLabel": "UFC"
   },
   {
-   "title": "Rory McIlroy wows at Golf Channel Games with near hole-in-one via putter",
-   "summary": "At the Optum Golf Channel Games, Rory McIlroy delivered arguably one of his greatest shots, nearly holing a 150-yarder -- with a putter.",
-   "link": "https://www.espn.com/golf/story/_/id/50806386/rory-mcilroy-nearly-holes-shot-golf-games-putter",
-   "published": "2026-12-17T13:11:00Z",
-   "source": "ESPN",
-   "sport": "golf",
-   "sportLabel": "Golf"
-  },
-  {
-   "title": "Alex Pereira earns another KO win to rise in men's P4P top 10",
-   "summary": "How high did Alex Pereira rise in ESPN's P4P men's top 10 after earning his first UFC heavyweight win?",
-   "link": "https://www.espn.com/mma/story/_/id/24067525/mma-pound-rankings-ko-win-alex-pereira",
-   "published": "2026-12-17T12:51:31Z",
-   "source": "ESPN",
-   "sport": "ufc",
-   "sportLabel": "UFC"
-  },
-  {
-   "title": "Ciryl Gane to become first active UFC champion to compete in RAF",
-   "summary": "Ciryl Gane will become the first active UFC champion to compete in an RAF match when he debuts against Cain Velasquez in February.",
-   "link": "https://www.espn.com/mma/story/_/id/50776311/ciryl-gane-first-active-ufc-champion-compete-raf",
-   "published": "2026-12-17T11:13:18Z",
-   "source": "ESPN",
-   "sport": "ufc",
-   "sportLabel": "UFC"
-  },
-  {
-   "title": "2026 PFL Lyon: Where to watch, schedule, fight card",
-   "summary": "The bantamweight world title will be on the line in Lyon.",
-   "link": "https://www.espn.com/mma/story/_/id/50800825/2026-pfl-lyon-watch-fight-card-schedule",
-   "published": "2026-12-16T21:51:03Z",
-   "source": "ESPN",
-   "sport": "ufc",
-   "sportLabel": "UFC"
-  },
-  {
-   "title": "Scheffler matches Woods with 5th straight PGA Tour Player of Year award",
-   "summary": "World No. 1 golfer Scottie Scheffler was voted the PGA Tour Player of the Year for the fifth consecutive season, tying Tiger Woods for the longest stretch in winning the Jack Nicklaus Award.",
-   "link": "https://www.espn.com/golf/story/_/id/50797787/scheffler-matches-woods-5th-straight-pga-tour-player-year",
-   "published": "2026-12-16T19:21:59Z",
-   "source": "ESPN",
-   "sport": "golf",
-   "sportLabel": "Golf"
-  },
-  {
-   "title": "What Scottie Scheffler learned this season that he wants to take into next year",
-   "summary": "What Scottie Scheffler learned this season that he wants to take into next year",
-   "link": "https://www.espn.com/video/clip/_/id/50800999/what-scottie-scheffler-learned-season-wants-take-next-year",
-   "published": "2026-12-16T19:06:24Z",
-   "source": "ESPN",
-   "sport": "golf",
-   "sportLabel": "Golf"
-  },
-  {
-   "title": "Diego Lopes storms into lightweight divisional rankings with KO win",
+   "title": "Divisional rankings: Diego Lopes strengthens his case as a lightweight contender",
    "summary": "Here's a look at every weight class to determine the best of the best in UFC, PFL and beyond.",
    "link": "https://www.espn.com/mma/story/_/id/21807736/mma-divisional-rankings-ufc-pfl-weight-class",
-   "published": "2026-12-16T17:49:19Z",
+   "published": "2026-12-17T13:18:36+00:00",
    "source": "ESPN",
    "sport": "ufc",
    "sportLabel": "UFC"
   },
   {
-   "title": "Ferrari CEO won't comment on Christian Horner links but says 'big name' not needed",
+   "title": "Pereira knocks Pavlovich out cold, storms back into UFC heavyweight title hunt",
+   "summary": "Alex Pereira put himself back in the heavyweight title picture with a devastating second-round knockout of Sergei Pavlovich at UFC 335.",
+   "link": "https://www.espn.com/mma/story/_/id/50767243/alex-pereira-brutally-knocks-sergei-pavlovich-ufc-335",
+   "published": "2026-12-17T13:00:06+00:00",
+   "source": "ESPN",
+   "sport": "ufc",
+   "sportLabel": "UFC"
+  },
+  {
+   "title": "MMA pound-for-pound rankings: Alex Pereira rises after KO victory",
+   "summary": "How high did Pereira rise in ESPN's P4P men's top 10 after earning his first UFC heavyweight win?",
+   "link": "https://www.espn.com/mma/story/_/id/24067525/mma-pound-rankings-ko-win-alex-pereira",
+   "published": "2026-12-17T12:56:35+00:00",
+   "source": "ESPN",
+   "sport": "ufc",
+   "sportLabel": "UFC"
+  },
+  {
+   "title": "Heavyweight champ Gane, in UFC first, to face Velasquez in RAF",
+   "summary": "Ciryl Gane will become the first active UFC champion to compete in an RAF match when he debuts against Cain Velasquez in February.",
+   "link": "https://www.espn.com/mma/story/_/id/50776311/ciryl-gane-first-active-ufc-champion-compete-raf",
+   "published": "2026-12-17T11:13:18+00:00",
+   "source": "ESPN",
+   "sport": "ufc",
+   "sportLabel": "UFC"
+  },
+  {
+   "title": "The fight life of Celtics coach Joe Mazzulla",
+   "summary": "Mazzulla's dedication to MMA is the perfect window into his quest to get better as an NBA coach.",
+   "link": "https://www.espn.com/nba/story/_/id/50792577/joe-mazzulla-boston-celtics-mma-ufc",
+   "published": "2026-12-16T23:46:59+00:00",
+   "source": "ESPN",
+   "sport": "ufc",
+   "sportLabel": "UFC"
+  },
+  {
+   "title": "Ferrari CEO won't comment on Horner links but says 'big name' not needed",
    "summary": "Ferrari does not need a \"big name\" signing to replace Fred Vasseur as team principal, the company's CEO Benedetto Vigna has said.",
    "link": "https://www.espn.com/f1/story/_/id/50798391/ferrari-f1-christian-horner-benedetto-vigna",
-   "published": "2026-12-16T17:08:28Z",
+   "published": "2026-12-16T17:08:28+00:00",
    "source": "ESPN",
    "sport": "f1",
    "sportLabel": "Formula 1"
   },
   {
-   "title": "Rory McIlroy to help design course for 2031 Ryder Cup in Spain",
-   "summary": "Rory McIlroy will assist golf course architects Gil Hanse and Jim Wagner in designing the course in Spain that will host the 2031 Ryder Cup.",
-   "link": "https://www.espn.com/golf/story/_/id/50800141/rory-mcilroy-help-design-golf-course-2031-ryder-cup",
-   "published": "2026-12-16T17:00:37Z",
-   "source": "ESPN",
-   "sport": "golf",
-   "sportLabel": "Golf"
-  },
-  {
-   "title": "UFC confirms return of London event at O2 Arena for 2027",
+   "title": "UFC confirm return to London's O2 Arena in 2027",
    "summary": "The UFC has confirmed that its London event will return in March 2027 at The O2 Arena.",
    "link": "https://www.espn.com/ufc/story/_/id/50799271/ufc-london-mma-2027",
-   "published": "2026-12-16T15:32:10Z",
+   "published": "2026-12-16T15:32:10+00:00",
    "source": "ESPN",
    "sport": "ufc",
    "sportLabel": "UFC"
@@ -932,280 +905,379 @@
    "title": "Former Croatian tennis CEO banned 18 years for giving corrupt wild cards",
    "summary": "A former chief executive of the Croatian tennis association has been banned for 18 years for allocating wild cards that facilitated corruption at a tournament, the sport's investigators said Wednesday.",
    "link": "https://www.espn.com/tennis/story/_/id/50797679/ex-croatian-tennis-ceo-banned-18-years-corrupt-wild-cards",
-   "published": "2026-12-16T12:06:24Z",
+   "published": "2026-12-16T12:06:24+00:00",
    "source": "ESPN",
    "sport": "tennis",
    "sportLabel": "Tennis"
   },
   {
-   "title": "Max Verstappen's long-time engineer to start as McLaren racing chief in July",
+   "title": "Springboks' Etzebeth takes 'extended sabbatical' from all rugby",
+   "summary": "Springboks star, and South Africa's most-capped player, Eben Etzebeth will take an \"extended sabbatical\" from the sport to rest ahead of next year's Rugby World Cup.",
+   "link": "https://www.espn.com/espn/story/_/id/50797439/south-africa-star-eben-etzebeth-take-extended-sabbatical-all-rugby",
+   "published": "2026-12-16T10:46:39+00:00",
+   "source": "ESPN",
+   "sport": "rugby",
+   "sportLabel": "Rugby"
+  },
+  {
+   "title": "Sources: Sinckler agrees deal to sign for Saracens, could return for England",
+   "summary": "Kyle Sinckler will be back in the mix for a spot in the England squad for the 2027 men's Rugby World Cup after agreeing a deal to sign for Saracens, sources have told ESPN.",
+   "link": "https://www.espn.com/rugby/story/_/id/50796857/kyle-sinckler-saracens-rugby",
+   "published": "2026-12-16T09:23:11+00:00",
+   "source": "ESPN",
+   "sport": "rugby",
+   "sportLabel": "Rugby"
+  },
+  {
+   "title": "Long-time Verstappen engineer to start as McLaren chief racing officer in July",
    "summary": "McLaren has confirmed Gianpiero Lambiase, Max Verstappen's long-time race engineer, will start work as their chief racing officer on July 1 next year.",
    "link": "https://www.espn.com/f1/story/_/id/50790393/max-verstappen-gianpiero-lambiase-red-bull-mclaren",
-   "published": "2026-12-16T01:57:12Z",
+   "published": "2026-12-16T01:57:12+00:00",
    "source": "ESPN",
    "sport": "f1",
    "sportLabel": "Formula 1"
   },
   {
-   "title": "Martin Brundle: Lewis Hamilton, Charles Leclerc 'shocked' by Vasseur exit",
+   "title": "Trial begins for motocross stars' agent charged with wire fraud",
+   "summary": "Lucas Mirtl, 43, a former motocross mechanic from Western Australia who traveled with freestyle motocross riders before becoming an agent, has pleaded not guilty to four counts of wire fraud.",
+   "link": "https://www.espn.com/racing/story/_/id/50784642/trial-begins-motocross-stars-agent-wire-fraud",
+   "published": "2026-12-15T21:59:07+00:00",
+   "source": "ESPN",
+   "sport": "motorsport",
+   "sportLabel": "Motorsport"
+  },
+  {
+   "title": "Brundle: Hamilton and Leclerc will be 'pretty shocked' by Vasseur exit",
    "summary": "Ferrari driver's Lewis Hamilton and Charles Leclerc will be \"pretty shocked\" by team principal, Fred Vasseur's, sudden departure from the team just one week after the season finale in Abu Dhabi.",
    "link": "https://www.espn.com/f1/story/_/id/50787669/martin-brundle-fred-vasseur-ferrari",
-   "published": "2026-12-15T19:13:36Z",
+   "published": "2026-12-15T19:13:36+00:00",
    "source": "ESPN",
    "sport": "f1",
    "sportLabel": "Formula 1"
   },
   {
-   "title": "Lewis Hamilton pays heartfelt tribute to Fred Vasseur after Ferrari exit",
+   "title": "Hamilton pays tribute to Vasseur: F1 career wouldn't look the same without him",
    "summary": "Lewis Hamilton has paid an emotional tribute to outgoing Ferrari team principal Fred Vasseur, saying his career would not have been the same without him.",
    "link": "https://www.espn.com/f1/story/_/id/50789233/lewis-hamilton-fred-vasseur-ferrari-exit",
-   "published": "2026-12-15T14:59:24Z",
+   "published": "2026-12-15T14:59:24+00:00",
    "source": "ESPN",
    "sport": "f1",
    "sportLabel": "Formula 1"
   },
   {
-   "title": "UFC announces Road to UFC, Fight Night for IG Arena, Nagoya, in March 2027",
-   "summary": "The UFC is returning to Japan for the first time since 2017, with a Fight Night event in Nagoya in March 2027.",
-   "link": "https://www.espn.com/mma/ufc/story/_/id/50784413/ufc-returning-japan",
-   "published": "2026-12-15T00:36:05Z",
+   "title": "Antonelli finally collects F1 title trophy as Verstappen misses FIA gala",
+   "summary": "Kimi Antonelli has collected his first Formula 1 world championship trophy at an FIA gala event in Shanghai, China, with four-time champion Max Verstappen absent from the ceremony.",
+   "link": "https://www.espn.com/f1/story/_/id/50752394/kimi-antonelli-formula-1-championship-fia-max-verstappen",
+   "published": "2026-12-15T13:46:18+00:00",
    "source": "ESPN",
-   "sport": "ufc",
-   "sportLabel": "UFC"
+   "sport": "f1",
+   "sportLabel": "Formula 1"
+  },
+  {
+   "title": "Over 500 rugby concussion legal claims thrown out before trial",
+   "summary": "More than 500 High Court claims against rugby's governing bodies from players who alleged they suffered brain injuries during their careers have been thrown out before a trial.",
+   "link": "https://www.espn.com/rugby/story/_/id/50751122/rugby-concussion-legal-claims-trial-high-court",
+   "published": "2026-12-15T10:13:30+00:00",
+   "source": "ESPN",
+   "sport": "rugby",
+   "sportLabel": "Rugby"
+  },
+  {
+   "title": "Springboks coach Erasmus: World Rugby ban 'sad' and 'weird'",
+   "summary": "Rassie Erasmus has called the six-game ban handed down by World Rugby last month \"sad\" and \"weird.\"",
+   "link": "https://www.espn.com/rugby/story/_/id/50783469/rassie-erasmus-rugby-ban-sad",
+   "published": "2026-12-14T22:43:49+00:00",
+   "source": "ESPN",
+   "sport": "rugby",
+   "sportLabel": "Rugby"
   },
   {
    "title": "Cruz Hewitt, son of Lleyton, gets Australian Open wild card",
    "summary": "Cruz Hewitt, the 18-year-old son of former Australian tennis star Lleyton Hewitt, has been granted a wild card entry in January's Australian Open.",
    "link": "https://www.espn.com/tennis/story/_/id/50783107/cruz-hewitt-son-lleyton-gets-australian-open-wild-card",
-   "published": "2026-12-14T21:35:31Z",
+   "published": "2026-12-14T21:35:31+00:00",
    "source": "ESPN",
    "sport": "tennis",
    "sportLabel": "Tennis"
   },
   {
-   "title": "Diego Lopes is ready for another former champion after UFC 335",
-   "summary": "Diego Lopes and Alex Pereira could be in line for even bigger fights following UFC 335.",
+   "title": "UFC 335 what's next: Diego Lopes is ready to take on another former champion",
+   "summary": "Lopes and Alex Pereira could be in line for even bigger fights following UFC 335.",
    "link": "https://www.espn.com/mma/story/_/id/50775106/ufc-335-next-lopes-ready-another-former-champion",
-   "published": "2026-12-14T17:21:30Z",
+   "published": "2026-12-14T18:10:54+00:00",
    "source": "ESPN",
    "sport": "ufc",
    "sportLabel": "UFC"
   },
   {
-   "title": "Why Fred Vasseur quit Ferrari -- and is Christian Horner the answer?",
-   "summary": "Fred Vasseur's shock resignation from Ferrari raises two immediate questions -- why now, and is this the moment Formula 1's most frustrating team turns to Christian Horner?",
-   "link": "https://www.espn.com/f1/story/_/id/50779310/ferrari-fred-vasseur-christian-horner-why",
-   "published": "2026-12-14T14:59:34Z",
+   "title": "Vasseur, Hamilton and Leclerc's F1 boss, quits Ferrari in shock resignation",
+   "summary": "Fred Vasseur has resigned as Ferrari boss, the company confirmed on Monday. Vasseur was a key architect in bringing Lewis Hamilton to Ferrari.",
+   "link": "https://www.espn.com/f1/story/_/id/50778323/fred-vasseur-ferrari-quits-charles-leclerc-lewis-hamilton",
+   "published": "2026-12-14T13:45:23+00:00",
    "source": "ESPN",
-   "sport": "f1",
-   "sportLabel": "Formula 1"
+   "sport": "motorsport",
+   "sportLabel": "Motorsport"
   },
   {
-   "title": "Lewis Hamilton and Charles Leclerc 'got rid of' Fred Vasseur - Bernie Ecclestone",
+   "title": "Ecclestone: 'Matter of time' before Hamilton, Leclerc 'got rid of' boss Vasseur",
    "summary": "Bernie Ecclestone has claimed Fred Vasseur was forced out of Ferrari by Lewis Hamilton and Charles Leclerc because he had \"lost control\" of the team's warring drivers.",
    "link": "https://www.espn.com/f1/story/_/id/50779270/ferrari-lewis-hamilton-charles-leclerc-fred-vasseur-bernie-ecclestone",
-   "published": "2026-12-14T12:57:08Z",
+   "published": "2026-12-14T12:57:08+00:00",
    "source": "ESPN",
-   "sport": "f1",
-   "sportLabel": "Formula 1"
+   "sport": "motorsport",
+   "sportLabel": "Motorsport"
   },
   {
-   "title": "Sigg, Hoey, Dumont de Chassart, Watkins, Ponder get PGA Tour cards at Q-school",
-   "summary": "Greyson Sigg, Rico Hoey, Adrien Dumont de Chassart, Matthew Watkins and Thomas Ponder secured the five PGA Tour spots available at Q-school on Sunday.",
-   "link": "https://www.espn.com/golf/story/_/id/50773417/greyson-sigg-5-secure-pga-tour-cards-q-school",
-   "published": "2026-12-13T22:06:22Z",
+   "title": "Bristol Bears announce signing of All Black great Beauden Barrett in 'landmark' signing for Gallagher PREM",
+   "summary": "Bristol Bears have announced that All Blacks star Beauden Barrett, the two-time World Rugby player of the year, will join the club ahead of the 2027-28 season in what the club called a \"landmark signing\".",
+   "link": "https://www.espn.com/rugby/story/_/id/50778199/bristol-bears-beauden-barrett-new-zealand-rugby-union",
+   "published": "2026-12-14T08:42:51+00:00",
    "source": "ESPN",
-   "sport": "golf",
-   "sportLabel": "Golf"
+   "sport": "rugby",
+   "sportLabel": "Rugby"
   },
   {
-   "title": "UFC 335: Pereira is reinvigorating heavyweight; Lopes is a man on the move",
-   "summary": "Alex Pereira is leading a division's resurgence, and Diego Lopes can shine in more than one weight class.",
-   "link": "https://www.espn.com/mma/story/_/id/50767993/ufc-335-takeaways-alex-pereira-diego-lopes",
-   "published": "2026-12-13T14:28:31Z",
+   "title": "Aston Martin axe Israel-linked sponsor Ondas after reported staff resignations",
+   "summary": "Aston Martin's Formula 1 team has terminated its sponsorship deal with U.S. defence technology company Ondas less than a month after announcing the partnership.",
+   "link": "https://www.espn.com/f1/story/_/id/50771320/aston-martin-ondas-israel",
+   "published": "2026-12-13T19:45:48+00:00",
+   "source": "ESPN",
+   "sport": "motorsport",
+   "sportLabel": "Motorsport"
+  },
+  {
+   "title": "Lopes needs just 58 seconds to KO Oliveira, claim BMF title at UFC 335",
+   "summary": "Diego Lopes needed just 58 seconds to finish Charles Oliveira in brutal fashion in their BMF title fight at UFC 335.",
+   "link": "https://www.espn.com/mma/story/_/id/50767424/diego-lopes-wins-bmf-title-ko-charles-oliveira-ufc-335",
+   "published": "2026-12-13T18:16:43+00:00",
    "source": "ESPN",
    "sport": "ufc",
    "sportLabel": "UFC"
   },
   {
-   "title": "Jackson Koivun-Kiara Romero team share Grant Thornton lead",
-   "summary": "Childhood friends Jackson Koivun and Kiara Romero share the lead in the Grant Thornton Invitational, an event that pairs PGA and LPGA pros in two-person teams.",
-   "link": "https://www.espn.com/golf/story/_/id/50754917/jackson-koivun-kiara-romero-team-share-grant-thornton-lead",
-   "published": "2026-12-11T22:07:24Z",
+   "title": "McLaren lose $9m as bid to overturn Norris penalty fails, Red Bull remain 3rd",
+   "summary": "McLaren have been in unsuccessful in their appeal against Lando Norris' five-second penalty in the Abu Dhabi Grand Prix, meaning Red Bull retain third place in the 2026 Constructors' Championship.",
+   "link": "https://www.espn.com/f1/story/_/id/50759351/mclaren-lando-norris-red-bull",
+   "published": "2026-12-12T13:57:11+00:00",
    "source": "ESPN",
-   "sport": "golf",
-   "sportLabel": "Golf"
+   "sport": "motorsport",
+   "sportLabel": "Motorsport"
+  },
+  {
+   "title": "FIA awards 2026: How to watch, full schedule and who will be there",
+   "summary": "The FIA awards have arrived, meaning Formula 1 world champion Kimi Antonelli won't have to wait any longer to get his hands on the iconic trophy.",
+   "link": "https://www.espn.com/f1/story/_/id/50754332/fia-awards-2026-kimi-antonelli-schedule-where",
+   "published": "2026-12-11T22:31:59+00:00",
+   "source": "ESPN",
+   "sport": "motorsport",
+   "sportLabel": "Motorsport"
+  },
+  {
+   "title": "Way-too-early predictions for F1 2027: Ferrari will go winless, Russell revival",
+   "summary": "The 2026 F1 season just ended five days ago, but we're already beginning looking to 2027 by making our way-too-early predictions for next year.",
+   "link": "https://www.espn.com/racing/f1/story/_/id/50742705/early-f1-2027-predictions",
+   "published": "2026-12-11T15:24:32+00:00",
+   "source": "ESPN",
+   "sport": "motorsport",
+   "sportLabel": "Motorsport"
   },
   {
    "title": "Top-ranked players Zverev, Rybakina named World Tennis champions of the year",
    "summary": "Top-ranked Alexander Zverev and fellow No. 1 Elena Rybakina were named World Tennis champions of the year on Friday.",
    "link": "https://www.espn.com/tennis/story/_/id/50750844/zverev-rybakina-named-world-tennis-champions-year",
-   "published": "2026-12-11T11:10:31Z",
+   "published": "2026-12-11T11:10:31+00:00",
    "source": "ESPN",
    "sport": "tennis",
    "sportLabel": "Tennis"
   },
   {
-   "title": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
-   "summary": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
-   "link": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018",
-   "published": "2026-12-10T21:08:20Z",
-   "source": "ESPN",
-   "sport": "golf",
-   "sportLabel": "Golf"
-  },
-  {
-   "title": "Frances Tiafoe to face Tommy Paul in pickleball tournament",
+   "title": "Frances Tiafoe to face Tommy Paul in California pickleball tournament",
    "summary": "Frances Tiafoe will take on tennis rival Tommy Paul in a pickleball tournament March 1 in Southern California.",
    "link": "https://www.espn.com/tennis/story/_/id/50741636/frances-tiafoe-face-tommy-paul-pickleball-tournament",
-   "published": "2026-12-10T16:54:35Z",
+   "published": "2026-12-10T16:54:35+00:00",
    "source": "ESPN",
    "sport": "tennis",
    "sportLabel": "Tennis"
   },
   {
-   "title": "Madison Keys confirms she won't play Australian Open",
-   "summary": "Madison Keys, amid a break from tennis, confirmed that she won't be competing in the 2027 Australian Open.",
-   "link": "https://www.espn.com/tennis/story/_/id/50736050/madison-keys-confirms-play-australian-open",
-   "published": "2026-12-10T00:04:34Z",
+   "title": "Nations Championship huddle: France dazzle, Springboks fall at final hurdle, what now for England?",
+   "summary": "ESPN's Tom Hamilton, James Regan and Brittany Mitchell asses the final weekend and the tournament as a whole.",
+   "link": "https://www.espn.com/rugby/story/_/id/50632589/nations-championship-rugby-england-france-south-africa",
+   "published": "2026-12-02T12:44:08+00:00",
+   "source": "ESPN",
+   "sport": "rugby",
+   "sportLabel": "Rugby"
+  },
+  {
+   "title": "Wales end Nations Championship campaign with six-try win over Japan",
+   "summary": "Wales wrapped up their autumn campaign with a six-try 40-10 Nations Championship victory over Japan.",
+   "link": "https://www.espn.com/rugby/story/_/id/50621398/wales-nations-championship-japan-rugby-report",
+   "published": "2026-11-28T20:24:20+00:00",
+   "source": "ESPN",
+   "sport": "rugby",
+   "sportLabel": "Rugby"
+  },
+  {
+   "title": "Ireland complete autumn clean sweep with Australia win",
+   "summary": "Ireland completed an autumn clean sweep after emerging from a scrappy clash with Australia with a 38-14 victory that was marred by the large number of empty seats at Allianz Stadium.",
+   "link": "https://www.espn.com/rugby/story/_/id/50615015/ireland-australia-nations-championship",
+   "published": "2026-11-28T20:24:19+00:00",
+   "source": "ESPN",
+   "sport": "rugby",
+   "sportLabel": "Rugby"
+  },
+  {
+   "title": "Marc Márquez retirement ends a historic MotoGP career, cements his GOAT status",
+   "summary": "Marc Márquez is retiring from MotoGP at the end of the season, a campaign in which he rewrote the history books and ended all debate: He is the GOAT.",
+   "link": "https://www.espn.com/racing/story/_/id/50613084/marc-marquez-motogp-retire-goat",
+   "published": "2026-11-27T19:44:44+00:00",
+   "source": "ESPN",
+   "sport": "motorsport",
+   "sportLabel": "Motorsport"
+  },
+  {
+   "title": "Sources: Bristol near stunning coup for All Blacks star Beauden Barrett",
+   "summary": "Bristol Bears are closing in on the stunning coup of signing All Blacks superstar Beauden Barrett on a two-year deal, sources have told ESPN.",
+   "link": "https://www.espn.com/rugby/story/_/id/50591165/beauden-barrett-bristol-all-blacks-signing",
+   "published": "2026-11-25T15:09:38+00:00",
+   "source": "ESPN",
+   "sport": "rugby",
+   "sportLabel": "Rugby"
+  },
+  {
+   "title": "The best tennis players of 2026: Zverev, Rybakina and many more",
+   "summary": "As the 2026 tennis season comes to a close, we name the top players and moments of the year.",
+   "link": "https://www.espn.com/tennis/story/_/id/50574609/zverev-rybakina-alcaraz-andreeva-top-tennis-players-2026",
+   "published": "2026-11-23T22:53:18+00:00",
    "source": "ESPN",
    "sport": "tennis",
    "sportLabel": "Tennis"
   },
   {
-   "title": "ATP Tour cuts doubles prize money, reduces field sizes at Masters 1000 events",
-   "summary": "Long-feared cuts in prize money and tournament sizes for doubles players were made official by the men's tennis tour on Wednesday.",
-   "link": "https://www.espn.com/tennis/story/_/id/50734863/atp-tour-cuts-doubles-prize-money-reduces-field-sizes-masters-1000-events",
-   "published": "2026-12-09T21:38:25Z",
+   "title": "Lewis Moody on life with MND: Behind the emotional haka, a father's fight to make every day count",
+   "summary": "In an interview with ESPN, Lewis Moody opens up about living with MND, telling his sons about his diagnosis, and finding hope, perspective and strength in family life.",
+   "link": "https://www.espn.com/rugby/story/_/id/50571759/lewis-moody-exclusive-mnd-haka-england-family",
+   "published": "2026-11-23T15:00:35+00:00",
+   "source": "ESPN",
+   "sport": "rugby",
+   "sportLabel": "Rugby"
+  },
+  {
+   "title": "FAQ: Why Zverev's rise to world No. 1 provokes mixed feelings",
+   "summary": "Alexander Zverev's climb to No. 1 presents a complicated scenario for fans, sponsors and media due to his history of domestic violence allegations.",
+   "link": "https://www.espn.com/tennis/story/_/id/50354131/alexander-sasha-zverev-world-no-1-ranking-domestic-abuse-charges",
+   "published": "2026-11-18T18:11:18+00:00",
    "source": "ESPN",
    "sport": "tennis",
    "sportLabel": "Tennis"
   },
   {
-   "title": "Justin Thomas withdraws from PNC Championship with back injury",
-   "summary": "Justin Thomas has pulled out of the PNC Championship because of a back injury that forced his early withdrawal from the Hero World Challenge last week.",
-   "link": "https://www.espn.com/golf/story/_/id/50733430/justin-thomas-back-withdraws-pnc-championship",
-   "published": "2026-12-09T18:43:47Z",
+   "title": "Whatever happened to Craig Simmons, maker of the fastest BBL hundred?",
+   "summary": "The man who made a century in 39 balls in his first season looks back at that golden summer and after",
+   "link": "https://www.espn.com/cricket/story/_/id/30522685/happened-craig-simmons-maker-fastest-bbl-hundred",
+   "published": "2025-06-25T16:11:24+00:00",
    "source": "ESPN",
-   "sport": "golf",
-   "sportLabel": "Golf"
+   "sport": "cricket",
+   "sportLabel": "Cricket"
   },
   {
-   "title": "Eala: \"Incredible and emotional experience\"",
-   "summary": "Filipina tennis star Alex Eala reflects after playing Janice Tjen in an exhibition match in front a Philippine-record tennis crowd of 31,128 at the Philippine Arena in Bulacan, north of Manila.",
-   "link": "https://www.espn.com/video/clip/_/id/50728751/incredible-emotional-experience",
-   "published": "2026-12-09T04:49:09Z",
+   "title": "WTC equations: India need to target five wins, Australia on easier footing",
+   "summary": "The ask for both teams will depend on how NZ fare in their series against Pakistan too",
+   "link": "https://www.espn.com/cricket/story/_/id/30522162/wtc-equations-india-need-target-five-wins-australia-easier-footing",
+   "published": "2020-12-18T14:13:00+00:00",
    "source": "ESPN",
-   "sport": "tennis",
-   "sportLabel": "Tennis"
+   "sport": "cricket",
+   "sportLabel": "Cricket"
   },
   {
-   "title": "Kyle Sinckler signs with Saracens, eligible for England World Cup campaign",
-   "summary": "Kyle Sinckler has signed with Saracens and will therefore be eligible to be selected for England's Rugby World Cup campaign next year.",
-   "link": "https://www.espn.com/rugby/story/_/id/50873006/kyle-sinckler-saracens-england-rugby",
-   "published": null,
+   "title": "NZ put pressure on India as race for Lord's heats up",
+   "summary": "If NZ sweep Pakistan, India will need at least four wins and three draws in eight Tests",
+   "link": "https://www.espn.com/cricket/story/_/id/30515460/world-test-championship-new-zealand-put-pressure-india-race-lord-final-heats-up",
+   "published": "2020-12-18T14:13:00+00:00",
    "source": "ESPN",
-   "sport": "rugby",
-   "sportLabel": "Rugby"
+   "sport": "cricket",
+   "sportLabel": "Cricket"
   },
   {
-   "title": "ESPN's 2027 crystal ball predictions for all major Australian codes",
-   "summary": "With the curtain closing on another year, we've asked our ESPN experts to pull out their crystal balls to predict the future.",
-   "link": "https://www.espn.com/espn/story/_/id/50457636/espn-2027-crystal-ball-predictions-all-major-australian-codes",
-   "published": null,
+   "title": "Excited about possibility but focused on Pakistan - Latham",
+   "summary": "Plunket Shield at start of the season was \"great for the guys to get into that mode of the longer form\", says Latham",
+   "link": "https://www.espn.com/cricket/story/_/id/30517313/nz-vs-wi-2nd-test-excited-possibility-playing-wtc-final-focused-pakistan-tom-latham",
+   "published": "2020-12-18T14:13:00+00:00",
    "source": "ESPN",
-   "sport": "rugby",
-   "sportLabel": "Rugby"
+   "sport": "cricket",
+   "sportLabel": "Cricket"
   },
   {
-   "title": "South Africa star Eben Etzebeth to take 'extended sabbatical' from all rugby",
-   "summary": "Springboks star, and South Africa's most-capped player, Eben Etzebeth will take an \"extended sabbatical\" from the sport to rest ahead of next year's Rugby World Cup.",
-   "link": "https://www.espn.com/espn/story/_/id/50797439/south-africa-star-eben-etzebeth-take-extended-sabbatical-all-rugby",
-   "published": null,
+   "title": "What will Pakistan do without Babar Azam?",
+   "summary": "As Babar Azam's prowess has increased, so has his side's tendency to rely heavily on him",
+   "link": "https://www.espn.com/cricket/story/_/id/30529998/new-zealand-vs-pakistan-pakistan-do-babar-azam",
+   "published": "2020-12-17T14:32:39+00:00",
    "source": "ESPN",
-   "sport": "rugby",
-   "sportLabel": "Rugby"
+   "sport": "cricket",
+   "sportLabel": "Cricket"
   },
   {
-   "title": "Sources: Kyle Sinckler agrees deal to sign for Saracens, could return for England",
-   "summary": "Kyle Sinckler will be back in the mix for a spot in the England squad for the 2027 men's Rugby World Cup after agreeing a deal to sign for Saracens, sources have told ESPN.",
-   "link": "https://www.espn.com/rugby/story/_/id/50796857/kyle-sinckler-saracens-rugby",
-   "published": null,
+   "title": "For Kohli, it will be about 'high-voltage cricket' but no 'unnecessary tension'",
+   "summary": "\"We understand that we are contributing to a larger cause, and the quality of cricket has to stand out\"",
+   "link": "https://www.espn.com/cricket/story/_/id/30529971/aus-vs-ind-1st-test-virat-kohli-about-high-voltage-cricket-no-unnecessary-tension",
+   "published": "2020-12-16T13:37:51+00:00",
    "source": "ESPN",
-   "sport": "rugby",
-   "sportLabel": "Rugby"
+   "sport": "cricket",
+   "sportLabel": "Cricket"
   },
   {
-   "title": "World Rugby ban 'sad' and 'weird' - Springboks coach Rassie Erasmus",
-   "summary": "Rassie Erasmus has called the six-game ban handed down by World Rugby last month \"sad\" and \"weird.\"",
-   "link": "https://www.espn.com/rugby/story/_/id/50783469/rassie-erasmus-rugby-ban-sad",
-   "published": null,
+   "title": "Rain leaves points shared after Turner onslaught",
+   "summary": "Hatcher, Maddinson turned things around in field before the Stars were left a tough six-over target",
+   "link": "https://www.espn.com/cricket/series/8044/report/1226867/perth-scorchers-vs-melbourne-stars-9th-match-big-bash-league",
+   "published": "2020-12-16T11:57:31+00:00",
    "source": "ESPN",
-   "sport": "rugby",
-   "sportLabel": "Rugby"
+   "sport": "cricket",
+   "sportLabel": "Cricket"
   },
   {
-   "title": "Bristol Bears announce signing of All Black great Beauden Barrett in 'landmark' signing",
-   "summary": "Bristol Bears have announced that All Blacks star Beauden Barrett, the two-time World Rugby player of the year, will join the club ahead of the 2027-28 season in what the club called a \"landmark signing\".",
-   "link": "https://www.espn.com/rugby/story/_/id/50778199/bristol-bears-beauden-barrett-new-zealand-rugby-union",
-   "published": null,
+   "title": "India name Shaw, Saha, Ashwin, Umesh in XI for first Test",
+   "summary": "Gill and Pant were left out of the day-night Test",
+   "link": "https://www.espn.com/cricket/story/_/id/30529486/australia-vs-india-2020-india-name-prithvi-shaw-wriddhiman-saha-r-ashwin-umesh-yadav-xi-first-test",
+   "published": "2020-12-16T10:38:16+00:00",
    "source": "ESPN",
-   "sport": "rugby",
-   "sportLabel": "Rugby"
+   "sport": "cricket",
+   "sportLabel": "Cricket"
   },
   {
-   "title": "More than 500 rugby concussion legal claims thrown out before trial",
-   "summary": "More than 500 High Court claims against rugby's governing bodies from players who alleged they suffered brain injuries during their careers have been thrown out before a trial.",
-   "link": "https://www.espn.com/rugby/story/_/id/50751122/rugby-concussion-legal-claims-trial-high-court",
-   "published": null,
+   "title": "Kohli: My 'personality' is a 'representation' of 'new India'",
+   "summary": "Greg Chappell had recently called Kohli the \"most Australian non-Australian cricketer of all time\"",
+   "link": "https://www.espn.com/cricket/story/_/id/30529723/aus-vs-ind-2020-1st-test-pink-ball-adelaide-chappell-virat-kohli-my-personality-representation-new-india",
+   "published": "2020-12-16T10:38:16+00:00",
    "source": "ESPN",
-   "sport": "rugby",
-   "sportLabel": "Rugby"
+   "sport": "cricket",
+   "sportLabel": "Cricket"
   },
   {
-   "title": "Code hoppers, star teenager Treyvon Pritchard among Wallabies training squad",
-   "summary": "Code-hoppers Angus Crichton and Zac Lomax have been included in a 46-man squad for a Wallabies training camp in Sydney next year alongside Pritchard brothers Treyvon and Kadin, who were targets of the PNG Chiefs.",
-   "link": "https://www.espn.com/rugby/story/_/id/50747846/angus-crichton-treyvon-pritchard-wallabies-squad",
-   "published": null,
+   "title": "A reassuring Australia-India rivalry to dull memories of a chaotic year",
+   "summary": "Given the challenges 2020 has thrown at everyone, it is refreshing just to talk about cricket again",
+   "link": "https://www.espn.com/cricket/story/_/id/30529489/aus-vs-ind-1st-test-adelaide-reassuring-australia-india-rivalry-dull-memories-chaotic-year",
+   "published": "2020-12-16T09:40:31+00:00",
    "source": "ESPN",
-   "sport": "rugby",
-   "sportLabel": "Rugby"
+   "sport": "cricket",
+   "sportLabel": "Cricket"
   },
   {
-   "title": "All Blacks' World Cup squad: Could these 33 players lift the Webb Ellis Cup?",
-   "summary": "New Zealand's players are enjoying a well-earned break after a brutal 2026 Test calendar, where some players enhanced their World Cup hopes and others faded from selection. Liam Napier names his 33-man squad.",
-   "link": "https://www.espn.com/rugby/story/_/id/50745583/all-blacks-world-cup-squad-year-out",
-   "published": null,
+   "title": "Australia's next superstar? Get to know Cameron Green",
+   "summary": "A first-class batting of average of 55 and bowling average 21 - the Western Australia allrounder has the makings of an outstanding cricketer",
+   "link": "https://www.espn.com/cricket/story/_/id/30529614/australia-vs-india-2020-australia-next-superstar-get-know-cameron-green",
+   "published": "2020-12-16T09:40:10+00:00",
    "source": "ESPN",
-   "sport": "rugby",
-   "sportLabel": "Rugby"
+   "sport": "cricket",
+   "sportLabel": "Cricket"
   },
   {
-   "title": "Rugby AU defends Caslick treatment after shock code switch",
-   "summary": "Charlotte Caslick has said she quit rugby union to play for Sydney Roosters after being offered a minimum-wage three-month \"train-and-trial\" by Rugby Australia.",
-   "link": "https://www.espn.com/rugby/story/_/id/50736712/rugby-australia-charlotte-caslick-treatment-switch",
-   "published": null,
+   "title": "West Indies to tour Bangladesh in January",
+   "summary": "Visitors will arrive in Dhaka on Jan 10; tour to feature three ODIs and two Tests",
+   "link": "https://www.espn.com/cricket/story/_/id/30524027/west-indies-tour-bangladesh-january-three-odis-two-tests",
+   "published": "2020-12-15T18:02:11+00:00",
    "source": "ESPN",
-   "sport": "rugby",
-   "sportLabel": "Rugby"
-  },
-  {
-   "title": "Wallabies Depth Chart: Where things stand after poor finish to 2026",
-   "summary": "With just 10 months until a home Rugby World Cup there appears more questions than answers of who makes the Wallabies World Cup squad.",
-   "link": "https://www.espn.com/rugby/story/_/id/50566034/wallabies-depth-chart-rugby-world-cup",
-   "published": null,
-   "source": "ESPN",
-   "sport": "rugby",
-   "sportLabel": "Rugby"
-  },
-  {
-   "title": "Springboks assistant coach Mzwandile Stick suspended for two matches",
-   "summary": "Springboks assistant coach Mzwandile Stick has been suspended for \"an attack on the impartiality and integrity\" of disciplinary committee members.",
-   "link": "https://www.espn.com/espn/story/_/id/50730648/springboks-assistant-coach-mzwandile-stick-suspended-two-matches",
-   "published": null,
-   "source": "ESPN",
-   "sport": "rugby",
-   "sportLabel": "Rugby"
+   "sport": "cricket",
+   "sportLabel": "Cricket"
   }
  ]
 }
