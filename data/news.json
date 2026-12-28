@@ -1,68 +1,329 @@
 {
- "fetchedAt": "2026-12-27T19:43:10+00:00",
+ "fetchedAt": "2026-12-28T01:03:08+00:00",
  "items": [
   {
-   "title": "Cold weather, bold fashion: Grant Delpit, Cleveland Browns lead NFL Week 16 arrivals",
-   "summary": "NFL players set the tone in Week 16 by arriving in style.",
-   "link": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16",
-   "published": "2026-12-27T19:41:08Z",
+   "title": "Panthers' defenders putting 'puzzle' together ahead of playoffs",
+   "summary": "While the offense is thriving, Carolina's defense sealed a win against Pittsburgh and is playing consistent ball at the right time.",
+   "link": "https://www.espn.com/nfl/story/_/id/50895488/carolina-panthers-defense-steelers-puzzle-playoffs-2026",
+   "published": "2026-12-28T01:00:45Z",
    "source": "ESPN",
    "sport": "nfl",
    "sportLabel": "NFL"
   },
   {
-   "title": "Fantasy football Week 16 inactives: Who is playing, who is out?",
-   "summary": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-   "link": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active",
-   "published": "2026-12-27T19:37:17Z",
+   "title": "Steelers to start QB Drew Allar in Week 17 after rookie replaces Will Howard",
+   "summary": "The Steelers will prepare rookie Drew Allar to start at quarterback in next Sunday's game against the Titans, coach Mike McCarthy said.",
+   "link": "https://www.espn.com/nfl/story/_/id/50896428/steelers-stick-drew-allar-qb1-week-17",
+   "published": "2026-12-28T00:59:21Z",
    "source": "ESPN",
    "sport": "nfl",
    "sportLabel": "NFL"
   },
   {
-   "title": "Marcus Rashford scores for Man United for the first time in more than 2 years",
-   "summary": "Marcus Rashford scored a goal for Manchester United for the first time in more than two years and helped the team move up to 14 points and out of the drop zone.",
-   "link": "https://www.espn.com/soccer/story/_/id/50892415/man-united-marcus-rashford-goal-nottingham-forest",
-   "published": "2026-12-27T19:33:23Z",
+   "title": "Tyler Loop's FG in OT ends Ravens' 9-game winless streak",
+   "summary": "Tyler Loop kicked a 44-yard field goal in overtime to give the Ravens a 23-20 win over the Browns. It was Baltimore's first win since Oct. 11.",
+   "link": "https://www.espn.com/nfl/story/_/id/50896302/tyler-loop-fg-ot-ends-ravens-9-game-winless-streak",
+   "published": "2026-12-28T00:58:48Z",
+   "source": "ESPN",
+   "sport": "nfl",
+   "sportLabel": "NFL"
+  },
+  {
+   "title": "Tony Popovic steps down as Socceroos boss: 'The greatest honour of my coaching career'",
+   "summary": "The Socceroos are without a coach after Football Australia confirmed on Monday that out-of-contract Tony Popovic will depart his role and take up a new position in club football.",
+   "link": "https://www.espn.com/soccer/story/_/id/50894950/tony-popovic-steps-socceroos-boss",
+   "published": "2026-12-28T00:58:35Z",
    "source": "ESPN",
    "sport": "football",
    "sportLabel": "Football"
+  },
+  {
+   "title": "No QB controversy, but Spencer Rattler is proving himself for 2027",
+   "summary": "While Tyler Shough is the Saints' choice for the future, Spencer Rattler has a chance to put quality play on tape for next season.",
+   "link": "https://www.espn.com/nfl/story/_/id/50895609/no-controversy-qb-spencer-rattler-proving-2027",
+   "published": "2026-12-28T00:57:50Z",
+   "source": "ESPN",
+   "sport": "nfl",
+   "sportLabel": "NFL"
+  },
+  {
+   "title": "Judging overreactions to NFL Week 16: More on Aaron Glenn, Matt LaFleur in 2027",
+   "summary": "Aaron Glenn staying put? Matt LaFleur on the hot seat? Chiefs winning the AFC West? Browns fumbled their playoff shot? Let's overreact to Week 16.",
+   "link": "https://www.espn.com/nfl/story/_/id/50892627/week-16-overreactions-2026-graziano-glenn-jets-lafleur",
+   "published": "2026-12-28T00:57:00Z",
+   "source": "ESPN",
+   "sport": "nfl",
+   "sportLabel": "NFL"
+  },
+  {
+   "title": "Rangers beat the Blues 4-2 for second straight win after 3-game losing streak",
+   "summary": "— Scott Morrow, Alexis Lafreniere and Pavel Dorofeyev scored to help New York take a two-goal lead and the Rangers beat the St. Louis Blues 4-2 on Sunday.",
+   "link": "http://www.espn.com/nhl/recap?gameId=401893007",
+   "published": "2026-12-28T00:56:32Z",
+   "source": "ESPN",
+   "sport": "hockey",
+   "sportLabel": "Hockey"
+  },
+  {
+   "title": "New York Rangers vs. St. Louis Blues: Game Highlights",
+   "summary": "New York Rangers vs. St. Louis Blues: Game Highlights",
+   "link": "https://www.espn.com/video/clip/_/id/50896539/game-highlights",
+   "published": "2026-12-28T00:55:07Z",
+   "source": "ESPN",
+   "sport": "hockey",
+   "sportLabel": "Hockey"
+  },
+  {
+   "title": "NFL Week 16: Big takeaways, questions and fantasy spin from every weekend game",
+   "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out this weekend's games.",
+   "link": "https://www.espn.com/nfl/story/_/id/50867730/week-16-games-takeaways-questions-2026",
+   "published": "2026-12-28T00:49:05Z",
+   "source": "ESPN",
+   "sport": "nfl",
+   "sportLabel": "NFL"
+  },
+  {
+   "title": "Patriots must reset in the AFC playoff hunt after their brutal 34-0 loss to Jets",
+   "summary": "Amid a tight chase in the AFC playoff hunt, the Patriots were pummeled 34-0 by the Jets on Sunday. Can New England reset and get right for its final two games?",
+   "link": "https://www.espn.com/nfl/story/_/id/50895971/week-16-new-england-patriots-bad-loss-jets-shutout-playoff-hunt",
+   "published": "2026-12-28T00:47:09Z",
+   "source": "ESPN",
+   "sport": "nfl",
+   "sportLabel": "NFL"
+  },
+  {
+   "title": "Fantasy football buzz: Leading Week 16 scorers through Sunday's 4 p.m. ET games",
+   "summary": "The leading scorers in fantasy football for Week 16.",
+   "link": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
+   "published": "2026-12-28T00:46:56Z",
+   "source": "ESPN",
+   "sport": "nfl",
+   "sportLabel": "NFL"
+  },
+  {
+   "title": "Thunder crush Rockets as 17.5-point dogs in season's largest upset",
+   "summary": "- Jared McCain had 29 points, Nikola Topic scored a career-high 20, and the injury-depleted Oklahoma City Thunder beat the Houston Rockets 119-102 on Sunday.",
+   "link": "https://www.espn.com/nba/story/_/id/50896265/okc-crushes-rockets-175-point-dogs-season-best-upset",
+   "published": "2026-12-28T00:44:01Z",
+   "source": "ESPN",
+   "sport": "nba",
+   "sportLabel": "NBA"
+  },
+  {
+   "title": "Canadiens' Dylan Larkin, Juraj Slafkovsky out 4-6 weeks with lower-body injuries",
+   "summary": "Forwards Dylan Larkin, who has six goals and 13 points since his Nov. 22 trade from the Detroit Red Wings, and Juraj Slafkovsky, a former No. 1 overall draft pick, are each out 4-6 weeks with lower-body injuries, the Montreal Canadiens announced Sunday.",
+   "link": "https://www.espn.com/nhl/story/_/id/50893340/canadiens-dylan-larkin-juraj-slafkovsky-indefinite",
+   "published": "2026-12-28T00:39:26Z",
+   "source": "ESPN",
+   "sport": "hockey",
+   "sportLabel": "Hockey"
   },
   {
    "title": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
    "summary": "We're following the NFL playoff picture and tight races in Weeks 16-18, plus the projected draft order. Which teams will make the postseason field?",
    "link": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
-   "published": "2026-12-27T19:26:22Z",
+   "published": "2026-12-28T00:36:30Z",
    "source": "ESPN",
    "sport": "nfl",
    "sportLabel": "NFL"
   },
   {
-   "title": "Why Adam Rank expects Caleb Williams to bounce back in Week 17",
-   "summary": "Why Adam Rank expects Caleb Williams to bounce back in Week 17",
-   "link": "https://www.espn.com/video/clip/_/id/50893089/why-adam-rank-expects-caleb-williams-bounce-back-week-17",
-   "published": "2026-12-27T19:23:13Z",
+   "title": "Panthers troll Steelers multiple times after win to headline NFL Week 16 trolls",
+   "summary": "The pettiness was on full display by NFL teams in Week 16, led by the Carolina Panthers.",
+   "link": "https://www.espn.com/nfl/story/_/id/50896096/nfl-week-16-trolls",
+   "published": "2026-12-28T00:34:39Z",
    "source": "ESPN",
    "sport": "nfl",
    "sportLabel": "NFL"
   },
   {
-   "title": "Man United move out of relegation zone with 2-0 win over Nottingham Forest",
-   "summary": "Marcus Rashford's first Manchester United goal in more than two years helped Mauricio Pochettino's side beat Nottingham Forest to move off the bottom and out of the Premier League relegation zone.",
-   "link": "http://www.espn.com/soccer/report/_/gameId/401879195",
-   "published": "2026-12-27T19:22:06Z",
+   "title": "Mahomes throws 2 TD passes and the Chiefs shut down the 49ers' high-scoring offense in 20-9 victory",
+   "summary": "— Patrick Mahomes threw for 196 yards and two touchdowns, the Chiefs shut down the highest-scoring offense in the NFL, and Kansas City continued its mastery of the San Francisco 49ers with a 20-9 victory Sunday.",
+   "link": "http://www.espn.com/nfl/recap?gameId=401873153",
+   "published": "2026-12-28T00:33:32Z",
+   "source": "ESPN",
+   "sport": "nfl",
+   "sportLabel": "NFL"
+  },
+  {
+   "title": "Fernando Mendoza throws for 241 yards and Raiders beat Titans 16-10",
+   "summary": "— Fernando Mendoza threw for 241 yards and the Las Vegas Raiders held off a late Tennessee rally to defeat the Titans 16-10 on Sunday in a matchup of the two most recent No. 1 overall draft picks.",
+   "link": "http://www.espn.com/nfl/recap?gameId=401873152",
+   "published": "2026-12-28T00:32:33Z",
+   "source": "ESPN",
+   "sport": "nfl",
+   "sportLabel": "NFL"
+  },
+  {
+   "title": "Arsenal's draw with Palace another sign that their defense is starting to falter",
+   "summary": "Arsenal's Premier League title was built on an almost impregnable defense. This season, however, there are signs that the champions can be got at.",
+   "link": "https://www.espn.com/soccer/story/_/id/50895000/arsenal-crystal-palace-premier-league-defence-fallible",
+   "published": "2026-12-28T00:19:32Z",
    "source": "ESPN",
    "sport": "football",
    "sportLabel": "Football"
   },
   {
-   "title": "Why Tyler Warren should be in fantasy championship lineups",
-   "summary": "Why Tyler Warren should be in fantasy championship lineups",
-   "link": "https://www.espn.com/video/clip/_/id/50893018/why-tyler-warren-fantasy-championship-lineups",
-   "published": "2026-12-27T19:20:54Z",
+   "title": "Arsenal must 'look in the mirror' after Crystal Palace draw - Mikel Arteta",
+   "summary": "Mikel Arteta said Arsenal \"need to look in the mirror\" after they failed to restore their six-point lead at the Premier League summit following a 1-1 draw with Crystal Palace at Selhurst Park on Sunday.",
+   "link": "https://www.espn.com/soccer/story/_/id/50895294/arsenal-frustrated-crystal-palace-draw-arteta",
+   "published": "2026-12-28T00:17:23Z",
    "source": "ESPN",
-   "sport": "nfl",
-   "sportLabel": "NFL"
+   "sport": "football",
+   "sportLabel": "Football"
+  },
+  {
+   "title": "Knicks' Josh Hart reflects on his own contract hopes after KAT extension",
+   "summary": "After the Knicks signed Karl-Anthony Towns to an extension last week, Josh Hart reflected Sunday, \"I could get extended tomorrow, I could get traded tomorrow. The NBA is an interesting place, so you go with it.\"",
+   "link": "https://www.espn.com/nba/story/_/id/50895707/knicks-josh-hart-reflects-own-contract-hopes-karl-anthony-towns-extension",
+   "published": "2026-12-28T00:02:00Z",
+   "source": "ESPN",
+   "sport": "nba",
+   "sportLabel": "NBA"
+  },
+  {
+   "title": "Tyler Herro (back) returns to Bucks' starting lineup vs. Magic",
+   "summary": "Tyler Herro was back in the starting lineup for the Bucks against the Magic in Orlando on Sunday after missing four games because of a back injury.",
+   "link": "https://www.espn.com/nba/story/_/id/50895606/tyler-herro-back-returns-bucks-starting-lineup-magic",
+   "published": "2026-12-27T23:47:02Z",
+   "source": "ESPN",
+   "sport": "nba",
+   "sportLabel": "NBA"
+  },
+  {
+   "title": "Jenkins: Terminating Gary Trent Jr.'s contract was 'best decision' for Bucks",
+   "summary": "Speaking before a game against the Magic in Orlando, Milwaukee coach Taylor Jenkins said that the organization's decision to terminate the contract of Gary Trent Jr. was in the best interests of the team and that the Bucks \"wish him all the best.\"",
+   "link": "https://www.espn.com/nba/story/_/id/50895377/releasing-trent-best-interests-bucks-jenkins-says",
+   "published": "2026-12-27T23:44:58Z",
+   "source": "ESPN",
+   "sport": "nba",
+   "sportLabel": "NBA"
+  },
+  {
+   "title": "Hutchison: Pochettino should not amend his current starting XI before Sunderland",
+   "summary": "Don Hutchison believes that Pochettino should not make changes to Manchester United's current starting XI, following their 2-0 victory against Nottingham Forest in the Premier League.",
+   "link": "https://www.espn.com/video/clip/_/id/50895056/pochettino-not-amend-current-starting-xi-sunderland",
+   "published": "2026-12-27T23:36:23Z",
+   "source": "ESPN",
+   "sport": "football",
+   "sportLabel": "Football"
+  },
+  {
+   "title": "Nicol: Chelsea won't win the Premier League relying on João Pedro",
+   "summary": "Steve Nicol warns Chelsea cannot rely solely on João Pedro if they want to contend for the Premier League title, despite his hat-trick against Coventry.",
+   "link": "https://www.espn.com/video/clip/_/id/50895292/chelsea-win-premier-league-relying-joao-pedro",
+   "published": "2026-12-27T23:36:19Z",
+   "source": "ESPN",
+   "sport": "football",
+   "sportLabel": "Football"
+  },
+  {
+   "title": "Hislop: Arsenal are currently playing predictable football",
+   "summary": "Shaka Hislop reacts to Arsenal's 1-1 draw against Crystal Palace, questioning whether the squad are playing 'like the best team in English football' should.",
+   "link": "https://www.espn.com/video/clip/_/id/50895361/arsenal-currently-playing-predictable-football",
+   "published": "2026-12-27T23:36:13Z",
+   "source": "ESPN",
+   "sport": "football",
+   "sportLabel": "Football"
+  },
+  {
+   "title": "76ers rule out LeBron James (lower back) vs. Clippers",
+   "summary": "LeBron James was ruled out for Sunday night's game at the Clippers as the 76ers continue to manage his lower back issues.",
+   "link": "https://www.espn.com/nba/story/_/id/50895374/76ers-rule-lebron-james-lower-back-vs-clippers",
+   "published": "2026-12-27T23:35:36Z",
+   "source": "ESPN",
+   "sport": "nba",
+   "sportLabel": "NBA"
+  },
+  {
+   "title": "Man United move out of relegation zone with win over Forest",
+   "summary": "Marcus Rashford's first goal for Manchester United in two years lifts the Red Devils to a much-needed 2-0 win over Nottingham Forest.",
+   "link": "https://www.espn.com/video/clip/_/id/50895524/man-united-move-relegation-zone-win-forest",
+   "published": "2026-12-27T23:27:09Z",
+   "source": "ESPN",
+   "sport": "football",
+   "sportLabel": "Football"
+  },
+  {
+   "title": "Jared McCain scores 29 as the injury-depleted Thunder beat the Rockets 119-102",
+   "summary": "— Jared McCain had 29 points, Nikola Topic scored a career-high 20, and the injury-depleted Oklahoma City Thunder beat the Houston Rockets 119-102 on Sunday.",
+   "link": "http://www.espn.com/nba/recap?gameId=401910195",
+   "published": "2026-12-27T23:16:32Z",
+   "source": "ESPN",
+   "sport": "nba",
+   "sportLabel": "NBA"
+  },
+  {
+   "title": "Oklahoma City Thunder vs. Houston Rockets: Game Highlights",
+   "summary": "Oklahoma City Thunder vs. Houston Rockets: Game Highlights",
+   "link": "https://www.espn.com/video/clip/_/id/50895411/game-highlights",
+   "published": "2026-12-27T23:16:16Z",
+   "source": "ESPN",
+   "sport": "nba",
+   "sportLabel": "NBA"
+  },
+  {
+   "title": "Frank miffed after VAR allows Arsenal goal: 'No doubt' Havertz got advantage",
+   "summary": "Crystal Palace boss Thomas Frank said the Premier League needs to have more cameras for VAR use after Arsenal striker Kai Havertz's controversial goal was allowed to stand in Sunday's 1-1 draw at Selhurst Park.",
+   "link": "https://www.espn.com/soccer/story/_/id/50895035/frank-miffed-var-arsenal-goal-havertz-advantage",
+   "published": "2026-12-27T23:02:18Z",
+   "source": "ESPN",
+   "sport": "football",
+   "sportLabel": "Football"
+  },
+  {
+   "title": "Philadelphia Flyers vs. Chicago Blackhawks: Game Highlights",
+   "summary": "Philadelphia Flyers vs. Chicago Blackhawks: Game Highlights",
+   "link": "https://www.espn.com/video/clip/_/id/50895341/game-highlights",
+   "published": "2026-12-27T22:56:35Z",
+   "source": "ESPN",
+   "sport": "hockey",
+   "sportLabel": "Hockey"
+  },
+  {
+   "title": "Nazar scores twice in the 3rd period as the Blackhawks beat the Flyers 3-1",
+   "summary": "— Frank Nazar scored two goals in the third period, helping the Chicago Blackhawks beat the Philadelphia Flyers 3-1 on Sunday.",
+   "link": "http://www.espn.com/nhl/recap?gameId=401893005",
+   "published": "2026-12-27T22:49:32Z",
+   "source": "ESPN",
+   "sport": "hockey",
+   "sportLabel": "Hockey"
+  },
+  {
+   "title": "Roy Keane backs Marcus Rashford to be a hero for Man United",
+   "summary": "Roy Keane has said he believes Marcus Rashford can still be a hero for Manchester United after Gary Neville suggested the forward's relationship with the club had become a \"marriage of convenience.\"",
+   "link": "https://www.espn.com/soccer/story/_/id/50894145/man-united-marcus-rashford-roy-keane-gary-neville",
+   "published": "2026-12-27T21:34:55Z",
+   "source": "ESPN",
+   "sport": "football",
+   "sportLabel": "Football"
+  },
+  {
+   "title": "Relegation fears remain, but Man United's big win bodes well for survival",
+   "summary": "Manchester United have spent the last few weeks demonstrating why they could get relegated. Against Nottingham Forest, they showed the talent and character they still possess.",
+   "link": "https://www.espn.com/soccer/story/_/id/50891838/man-united-premier-league-survival-relegation",
+   "published": "2026-12-27T21:30:35Z",
+   "source": "ESPN",
+   "sport": "football",
+   "sportLabel": "Football"
+  },
+  {
+   "title": "Arsenal drop points as late Palace goal leaves gap to Man City at 4",
+   "summary": "Axel Disasi salvaged a precious point for Crystal Palace in a 1-1 draw at Selhurst Park where Arsenal failed to record a clean sheet for a ninth straight contest across all competitions.",
+   "link": "http://www.espn.com/soccer/report/_/gameId/401878735",
+   "published": "2026-12-27T21:22:33Z",
+   "source": "ESPN",
+   "sport": "football",
+   "sportLabel": "Football"
+  },
+  {
+   "title": "Premier League recap: Arsenal draw Palace, Man United beat Forest",
+   "summary": "Arsenal failed to extend their lead at the top of the table, while Man United moved out of the relegation places with a 2-0 win over Forest. Join ESPN for updates.",
+   "link": "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal",
+   "published": "2026-12-27T21:12:17Z",
+   "source": "ESPN",
+   "sport": "football",
+   "sportLabel": "Football"
   },
   {
    "title": "Atkinson reveals his true character to save England from themselves",
@@ -74,15 +335,6 @@
    "sportLabel": "Cricket"
   },
   {
-   "title": "Premier League live updates: Arsenal visit Palace, United defeat Forest",
-   "summary": "Arsenal look to extend their lead at the top of the table, while Man United moved out of the relegation places with a 2-0 win over Forest. Join ESPN for updates.",
-   "link": "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal",
-   "published": "2026-12-27T19:11:13Z",
-   "source": "ESPN",
-   "sport": "football",
-   "sportLabel": "Football"
-  },
-  {
    "title": "Victor Wembanyama to sit out Hawks matchup after Christmas Day ankle sprain",
    "summary": "The Spurs have ruled out Victor Wembanyama against the Hawks due to a sprained left ankle suffered Christmas Day against the Knicks.",
    "link": "https://www.espn.com/nba/story/_/id/50892707/spurs-holding-victor-wembanyama-due-sprained-ankle",
@@ -90,15 +342,6 @@
    "source": "ESPN",
    "sport": "nba",
    "sportLabel": "NBA"
-  },
-  {
-   "title": "Source: Bengals DE Shemar Stewart week-to-week with knee injury",
-   "summary": "Bengals defensive end Shemar Stewart is considered week-to-week with a knee injury, a source told NFL Network's Ian Rapoport.",
-   "link": "https://www.espn.com/nfl/story/_/id/50892704/bengals-de-shemar-stewart-week-week-knee-injury",
-   "published": "2026-12-27T19:10:08Z",
-   "source": "ESPN",
-   "sport": "nfl",
-   "sportLabel": "NFL"
   },
   {
    "title": "Rabada looks to find a way, as South Africa seek to overturn their odds",
@@ -119,15 +362,6 @@
    "sportLabel": "Cricket"
   },
   {
-   "title": "Man United fans turn Old Trafford green and gold in latest protest against ownership",
-   "summary": "Thousands of Manchester United fans turned the inside of Old Trafford green and gold on Sunday in their latest protest against the club's ownership.",
-   "link": "https://www.espn.com/soccer/story/_/id/50892088/man-united-protests-glazers-ownership-green-gold",
-   "published": "2026-12-27T18:38:12Z",
-   "source": "ESPN",
-   "sport": "football",
-   "sportLabel": "Football"
-  },
-  {
    "title": "Salman Naseer: 'PSL has shaken up the status quo. Fear it not, embrace it'",
    "summary": "The PSL head talks about record direct signings, payment security, the league's growing impact, and more",
    "link": "https://www.espn.com/cricket/story/_/id/50892502/salman-naseer-interview-psl-shaken-status-quo-fear-not-embrace-it",
@@ -135,24 +369,6 @@
    "source": "ESPN",
    "sport": "cricket",
    "sportLabel": "Cricket"
-  },
-  {
-   "title": "Alonso: Fofana should apologise to Chelsea fans for his mistakes",
-   "summary": "Chelsea manager Xabi Alonso believes Wesley Fofana needs to apologise to the Chelsea fans after getting booed in Chelsea's 3-1 victory over Coventry City in the Premier League.",
-   "link": "https://www.espn.com/video/clip/_/id/50892651/fofana-apologise-chelsea-fans-mistakes",
-   "published": "2026-12-27T18:32:35Z",
-   "source": "ESPN",
-   "sport": "football",
-   "sportLabel": "Football"
-  },
-  {
-   "title": "Superdome crew repaints hashmarks before Saints' game after alignment error",
-   "summary": "The field crew at the Caesars Superdome had to repaint the hashmarks on Sunday morning before the Saints' game against the Cardinals.",
-   "link": "https://www.espn.com/nfl/story/_/id/50892515/superdome-crew-repaints-hashmarks-alignment-error",
-   "published": "2026-12-27T18:27:54Z",
-   "source": "ESPN",
-   "sport": "nfl",
-   "sportLabel": "NFL"
   },
   {
    "title": "Sooryavanshi pips Shanaka as India survive Sixer Shower and whitewash Sri Lanka",
@@ -173,15 +389,6 @@
    "sportLabel": "Hockey"
   },
   {
-   "title": "Xabi Alonso: Wesley Fofana 'needs to apologise' for Coventry error",
-   "summary": "Xabi Alonso said that Wesley Fofana needs to \"explain himself and apologise\" after the defender made an error that led to Chelsea conceding in a 3-1 win over Coventry City on Sunday.",
-   "link": "https://www.espn.com/soccer/story/_/id/50892199/xabi-alonso-wesley-fofana-needs-apologise",
-   "published": "2026-12-27T18:10:18Z",
-   "source": "ESPN",
-   "sport": "football",
-   "sportLabel": "Football"
-  },
-  {
    "title": "Bavuma to be assessed after experiencing 'discomfort' in right hand",
    "summary": "South Africa captain was hampered during latter stages of unbeaten innings on second evening",
    "link": "https://www.espn.com/cricket/story/_/id/50892244/eng-vs-sa-2nd-test-bavuma-assessed-experiencing-discomfort-right-hand",
@@ -189,15 +396,6 @@
    "source": "ESPN",
    "sport": "cricket",
    "sportLabel": "Cricket"
-  },
-  {
-   "title": "Chelsea's João Pedro nets sublime hat-trick on return to sink Coventry",
-   "summary": "João Pedro marked his return to Chelsea's starting line-up with a hat-trick which helped the Blues to a much-needed 3-1 victory over Coventry.",
-   "link": "http://www.espn.com/soccer/report/_/gameId/401878736",
-   "published": "2026-12-27T17:21:38Z",
-   "source": "ESPN",
-   "sport": "football",
-   "sportLabel": "Football"
   },
   {
    "title": "India reap rewards of Sooryavanshi's six-first approach",
@@ -218,15 +416,6 @@
    "sportLabel": "Cricket"
   },
   {
-   "title": "Schefter: This could be a 'potentially historic quarterback offseason'",
-   "summary": "Schefter: This could be a 'potentially historic quarterback offseason'",
-   "link": "https://www.espn.com/video/clip/_/id/50891978/a-potentially-historic-quarterback-offseason",
-   "published": "2026-12-27T16:52:28Z",
-   "source": "ESPN",
-   "sport": "nfl",
-   "sportLabel": "NFL"
-  },
-  {
    "title": "Markram issues apology after accidentally hitting fan with bat",
    "summary": "Batter throws bat after dismissal, which lands in crowd, striking an England spectator on the arm",
    "link": "https://www.espn.com/cricket/story/_/id/50891881/eng-vs-sa-2nd-test-markram-issues-apology-accidentally-hitting-fan-bat",
@@ -234,33 +423,6 @@
    "source": "ESPN",
    "sport": "cricket",
    "sportLabel": "Cricket"
-  },
-  {
-   "title": "Tedy Bruschi on Packers: 'This team's not tough and it's not smart'",
-   "summary": "Tedy Bruschi on Packers: 'This team's not tough and it's not smart'",
-   "link": "https://www.espn.com/video/clip/_/id/50891661/team-not-tough-not-smart",
-   "published": "2026-12-27T16:14:21Z",
-   "source": "ESPN",
-   "sport": "nfl",
-   "sportLabel": "NFL"
-  },
-  {
-   "title": "Maresca: Donnarumma may need resting after his mistakes",
-   "summary": "Manchester City manager Enzo Maresca believes Gianluigi Donnarumma may need 'resting' after his mistake against Newcastle in the Premier League.",
-   "link": "https://www.espn.com/video/clip/_/id/50891753/donnarumma-need-resting-mistakes",
-   "published": "2026-12-27T15:56:24Z",
-   "source": "ESPN",
-   "sport": "football",
-   "sportLabel": "Football"
-  },
-  {
-   "title": "Transfer rumors, news: Man United's Marcus Rashford to join Harry Kane at Bayern?",
-   "summary": "Manchester United forward Marcus Rashford is being tracked by Bayern for a January move. Transfer Talk has the latest.",
-   "link": "https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius",
-   "published": "2026-12-27T15:56:01Z",
-   "source": "ESPN",
-   "sport": "football",
-   "sportLabel": "Football"
   },
   {
    "title": "Fantasy adds, NBA bets to make Sunday: Lights, Camara, action for Trail Blazers",
@@ -279,33 +441,6 @@
    "source": "ESPN",
    "sport": "cricket",
    "sportLabel": "Cricket"
-  },
-  {
-   "title": "Rapoport: Bears cautiously optimistic Kyle Monangai will return for playoffs",
-   "summary": "Rapoport: Bears cautiously optimistic Kyle Monangai will return for playoffs",
-   "link": "https://www.espn.com/video/clip/_/id/50891495/bears-cautiously-optimistic-kyle-monangai-return-playoffs",
-   "published": "2026-12-27T15:39:31Z",
-   "source": "ESPN",
-   "sport": "nfl",
-   "sportLabel": "NFL"
-  },
-  {
-   "title": "Will Sean McVay and Matthew Stafford be back with Rams next season?",
-   "summary": "Will Sean McVay and Matthew Stafford be back with Rams next season?",
-   "link": "https://www.espn.com/video/clip/_/id/50891375/will-sean-mcvay-matthew-stafford-back-rams-next-season",
-   "published": "2026-12-27T15:35:19Z",
-   "source": "ESPN",
-   "sport": "nfl",
-   "sportLabel": "NFL"
-  },
-  {
-   "title": "Sources: Bears' Kyle Monangai avoided major injury on Zaire Franklin leg grab",
-   "summary": "Kyle Monangai's ACL is intact and there is no meniscus damage in the Bears RB's injured left knee, sources told NFL Network.",
-   "link": "https://www.espn.com/nfl/story/_/id/50891303/sources-bears-kyle-monangai-avoids-major-knee-injury",
-   "published": "2026-12-27T15:32:06Z",
-   "source": "ESPN",
-   "sport": "nfl",
-   "sportLabel": "NFL"
   },
   {
    "title": "India bat and bring in Brar and Siraj; Sri Lanka also make two changes",
@@ -333,15 +468,6 @@
    "source": "ESPN",
    "sport": "hockey",
    "sportLabel": "Hockey"
-  },
-  {
-   "title": "Brighton boss Fabian Hurzeler backs Jack Hinshelwood for England call-up",
-   "summary": "Brighton boss Fabian Hurzeler backed Jack Hinshelwood to \"definitely\" earn a senior England call-up following the 21-year-old's two-goal outing against Fulham.",
-   "link": "https://www.espn.com/soccer/story/_/id/50890557/brighton-fabian-hurzeler-jack-hinshelwood",
-   "published": "2026-12-27T12:09:58Z",
-   "source": "ESPN",
-   "sport": "football",
-   "sportLabel": "Football"
   },
   {
    "title": "Australia chip away but Conway and Ravindra give New Zealand the edge",
@@ -407,51 +533,6 @@
    "sportLabel": "Hockey"
   },
   {
-   "title": "Tampa Bay brings losing streak into game against Carolina",
-   "summary": "Tampa Bay Lightning (20-13-5, in the Atlantic Division) vs. Carolina Hurricanes (28-6-3, in the Metropolitan Division)",
-   "link": "http://www.espn.com/nhl/preview?gameId=401893016",
-   "published": "2026-12-27T09:11:37Z",
-   "source": "ESPN",
-   "sport": "hockey",
-   "sportLabel": "Hockey"
-  },
-  {
-   "title": "Canadiens take on the Stars after overtime win",
-   "summary": "Dallas Stars (22-12-2, in the Central Division) vs. Montreal Canadiens (19-12-8, in the Atlantic Division)",
-   "link": "http://www.espn.com/nhl/preview?gameId=401893008",
-   "published": "2026-12-27T09:11:35Z",
-   "source": "ESPN",
-   "sport": "hockey",
-   "sportLabel": "Hockey"
-  },
-  {
-   "title": "Predators bring road win streak into game against the Panthers",
-   "summary": "Nashville Predators (20-10-8, in the Central Division) vs. Florida Panthers (22-11-5, in the Atlantic Division)",
-   "link": "http://www.espn.com/nhl/preview?gameId=401893014",
-   "published": "2026-12-27T09:11:34Z",
-   "source": "ESPN",
-   "sport": "hockey",
-   "sportLabel": "Hockey"
-  },
-  {
-   "title": "Kings visit the Canucks after Kempe's 2-goal game",
-   "summary": "Los Angeles Kings (16-17-3, in the Pacific Division) vs. Vancouver Canucks (8-30-2, in the Pacific Division)",
-   "link": "http://www.espn.com/nhl/preview?gameId=401893018",
-   "published": "2026-12-27T09:11:33Z",
-   "source": "ESPN",
-   "sport": "hockey",
-   "sportLabel": "Hockey"
-  },
-  {
-   "title": "Ottawa visits New York after Batherson's 2-goal game",
-   "summary": "Ottawa Senators (23-10-5, in the Atlantic Division) vs. New York Islanders (18-13-7, in the Metropolitan Division)",
-   "link": "http://www.espn.com/nhl/preview?gameId=401893010",
-   "published": "2026-12-27T09:11:32Z",
-   "source": "ESPN",
-   "sport": "hockey",
-   "sportLabel": "Hockey"
-  },
-  {
    "title": "Lopez and Los Angeles take on the 76ers in non-conference play",
    "summary": "Philadelphia 76ers (20-11, second in the Eastern Conference) vs. Los Angeles Clippers (6-24, 14th in the Western Conference)",
    "link": "http://www.espn.com/nba/preview?gameId=401910205",
@@ -477,87 +558,6 @@
    "source": "ESPN",
    "sport": "nba",
    "sportLabel": "NBA"
-  },
-  {
-   "title": "Wembanyama leads San Antonio against Atlanta after 41-point showing",
-   "summary": "Atlanta Hawks (18-12, fourth in the Eastern Conference) vs. San Antonio Spurs (27-6, first in the Western Conference)",
-   "link": "http://www.espn.com/nba/preview?gameId=401910202",
-   "published": "2026-12-27T07:04:35Z",
-   "source": "ESPN",
-   "sport": "nba",
-   "sportLabel": "NBA"
-  },
-  {
-   "title": "Cleveland takes on Washington, seeks 4th straight victory",
-   "summary": "Washington Wizards (12-20, 14th in the Eastern Conference) vs. Cleveland Cavaliers (14-17, eighth in the Eastern Conference)",
-   "link": "http://www.espn.com/nba/preview?gameId=401910196",
-   "published": "2026-12-27T07:04:34Z",
-   "source": "ESPN",
-   "sport": "nba",
-   "sportLabel": "NBA"
-  },
-  {
-   "title": "Hornets face the Heat, look for 4th straight victory",
-   "summary": "Charlotte Hornets (12-18, 11th in the Eastern Conference) vs. Miami Heat (20-11, third in the Eastern Conference)",
-   "link": "http://www.espn.com/nba/preview?gameId=401910197",
-   "published": "2026-12-27T07:04:33Z",
-   "source": "ESPN",
-   "sport": "nba",
-   "sportLabel": "NBA"
-  },
-  {
-   "title": "New Orleans takes on Toronto on 7-game skid",
-   "summary": "New Orleans Pelicans (8-25, 13th in the Western Conference) vs. Toronto Raptors (12-19, 12th in the Eastern Conference)",
-   "link": "http://www.espn.com/nba/preview?gameId=401910207",
-   "published": "2026-12-27T07:04:32Z",
-   "source": "ESPN",
-   "sport": "nba",
-   "sportLabel": "NBA"
-  },
-  {
-   "title": "Milwaukee faces Orlando on 6-game road slide",
-   "summary": "Milwaukee Bucks (5-27, 15th in the Eastern Conference) vs. Orlando Magic (16-14, sixth in the Eastern Conference)",
-   "link": "http://www.espn.com/nba/preview?gameId=401910199",
-   "published": "2026-12-27T07:03:42Z",
-   "source": "ESPN",
-   "sport": "nba",
-   "sportLabel": "NBA"
-  },
-  {
-   "title": "Denver faces Indiana, aims for 4th straight win",
-   "summary": "Indiana Pacers (14-17, ninth in the Eastern Conference) vs. Denver Nuggets (17-12, seventh in the Western Conference)",
-   "link": "http://www.espn.com/nba/preview?gameId=401910203",
-   "published": "2026-12-27T07:03:40Z",
-   "source": "ESPN",
-   "sport": "nba",
-   "sportLabel": "NBA"
-  },
-  {
-   "title": "Portland faces Detroit on 3-game losing streak",
-   "summary": "Portland Trail Blazers (17-14, eighth in the Western Conference) vs. Detroit Pistons (18-13, fifth in the Eastern Conference)",
-   "link": "http://www.espn.com/nba/preview?gameId=401910201",
-   "published": "2026-12-27T07:03:39Z",
-   "source": "ESPN",
-   "sport": "nba",
-   "sportLabel": "NBA"
-  },
-  {
-   "title": "Doku saves Donnarumma with an excellent goal",
-   "summary": "Another Gianluigi Donnarumma mistake draws Newcastle level before Jérémy Doku give Manchester City the win with a spectacular strike.",
-   "link": "https://www.espn.com/video/clip/_/id/50887782/doku-saves-donnarumma-excellent-goal",
-   "published": "2026-12-27T00:55:32Z",
-   "source": "ESPN",
-   "sport": "football",
-   "sportLabel": "Football"
-  },
-  {
-   "title": "Fjørtoft: It would be a risk for Vinícius Júnior to go to Arsenal",
-   "summary": "Jan Åge Fjørtoft expresses his worries regarding Vinícius Júnior to Arsenal transfer rumours.",
-   "link": "https://www.espn.com/video/clip/_/id/50887469/a-risk-vinicius-junior-go-arsenal",
-   "published": "2026-12-26T23:59:37Z",
-   "source": "ESPN",
-   "sport": "football",
-   "sportLabel": "Football"
   },
   {
    "title": "Year in Review: Alex Eala raises bar for Philippine tennis with historic 2026 season",
