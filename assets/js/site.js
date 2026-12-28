@@ -1,16 +1,14 @@
 /* =====================================================================
-   sports-hub shared site script
-   - injects header + footer + cookie banner
-   - GDPR-style consent gate: analytics + ad scripts load ONLY after
-     explicit "Accept". Consent stored in localStorage.
+   Trash Talk shared site script
+   - injects header + footer + cookie notice
+   - the site sets no cookies; the notice dismissal is stored in localStorage
    ===================================================================== */
 
 (function () {
   "use strict";
 
-  var BRAND = "Kick Sports";           // <-- rename your brand here
-  var CONTACT_EMAIL = "hello@example.com"; // <-- your contact email
-  var CONSENT_KEY = "sh_cookie_consent_v1";
+  var BRAND = "Trash Talk";
+  var CONSENT_KEY = "tt_cookie_notice_v1";
 
   // Resolve relative path prefix so pages in /legal/ still find assets.
   var inSub = /\/legal\//.test(location.pathname);
@@ -29,8 +27,8 @@
     }).join("");
     return (
       '<header class="site-header"><div class="container nav">' +
-        '<a class="brand" href="' + ROOT + 'index.html">' +
-          '<span class="logo">K</span>' + BRAND +
+        '<a class="brand" href="' + ROOT + 'index.html" aria-label="Trash Talk home">' +
+          '<img src="' + ROOT + 'assets/img/trash-talk-logo.svg" alt="" width="336" height="64" />' +
         "</a>" +
         '<button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button>' +
         '<nav class="nav-links">' + items + "</nav>" +
@@ -67,57 +65,23 @@
           "stream, or distribute any live match footage; highlight videos play from the leagues' official YouTube channels. " +
           "Always verify with official sources.</div>" +
         '<div class="footer-bottom">&copy; ' + year + " " + BRAND +
-          '. All rights reserved. &middot; <a href="#" data-cookie-reopen>Cookie settings</a></div>' +
+          '. All rights reserved. &middot; <a href="#" data-cookie-reopen>Cookie notice</a></div>' +
       "</footer>"
     );
   }
 
-  /* ---------- Cookie banner ---------- */
+  /* ---------- Cookie notice ---------- */
   function cookieHTML() {
     return (
-      '<div class="cookie-banner" role="dialog" aria-label="Cookie consent">' +
-        "<p>We use cookies to analyse traffic and serve personalised ads. " +
-        "Necessary cookies are always on. You can accept all, reject non-essential, " +
-        'or read our <a href="' + ROOT + 'legal/cookies.html">Cookies Policy</a>.</p>' +
+      '<div class="cookie-banner" role="dialog" aria-label="Cookie notice">' +
+        "<p>Trash Talk sets no analytics or advertising cookies. We only keep " +
+        "this notice's dismissal in your browser's local storage. " +
+        'Read our <a href="' + ROOT + 'legal/cookies.html">Cookies Policy</a>.</p>' +
         '<div class="cookie-actions">' +
-          '<button class="btn primary" data-consent="all">Accept All</button>' +
-          '<button class="btn" data-consent="reject">Reject Non-Essential</button>' +
+          '<button class="btn primary" data-dismiss-notice>Got it</button>' +
         "</div>" +
       "</div>"
     );
-  }
-
-  /* ---------- Consent-gated third-party loading ---------- */
-  function loadAnalytics() {
-    // Replace G-XXXXXXX with your GA4 Measurement ID.
-    var GA_ID = "G-XXXXXXX";
-    if (GA_ID.indexOf("XXXX") !== -1) return; // not configured yet
-    var s = document.createElement("script");
-    s.async = true;
-    s.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID;
-    document.head.appendChild(s);
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { window.dataLayer.push(arguments); }
-    gtag("js", new Date());
-    gtag("config", GA_ID, { anonymize_ip: true });
-  }
-
-  function loadAds() {
-    // Replace ca-pub-XXXX with your AdSense publisher ID.
-    var PUB_ID = "ca-pub-XXXXXXXXXXXXXXXX";
-    if (PUB_ID.indexOf("XXXX") !== -1) return; // not configured yet
-    var s = document.createElement("script");
-    s.async = true;
-    s.crossOrigin = "anonymous";
-    s.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" + PUB_ID;
-    document.head.appendChild(s);
-    document.querySelectorAll("ins.adsbygoogle").forEach(function () {
-      (window.adsbygoogle = window.adsbygoogle || []).push({});
-    });
-  }
-
-  function applyConsent(value) {
-    if (value === "all") { loadAnalytics(); loadAds(); }
   }
 
   /* ---------- Boot ---------- */
@@ -129,7 +93,7 @@
     mount("site-header", headerHTML());
     mount("site-footer", footerHTML());
 
-    // cookie banner appended to body
+    // cookie notice appended to body
     var wrap = document.createElement("div");
     wrap.innerHTML = cookieHTML();
     document.body.appendChild(wrap.firstChild);
@@ -145,22 +109,19 @@
       });
     }
 
-    // consent state
+    // cookie notice state (drop the old pre-rebrand key if present)
+    try { localStorage.removeItem("sh_cookie_consent_v1"); } catch (e0) {}
     var saved = null;
     try { saved = localStorage.getItem(CONSENT_KEY); } catch (e) {}
-    if (saved) {
-      applyConsent(saved);
-    } else if (banner) {
+    if (!saved && banner) {
       banner.classList.add("show");
     }
 
-    // consent buttons
-    document.querySelectorAll("[data-consent]").forEach(function (btn) {
+    // dismiss notice
+    document.querySelectorAll("[data-dismiss-notice]").forEach(function (btn) {
       btn.addEventListener("click", function () {
-        var val = btn.getAttribute("data-consent");
-        try { localStorage.setItem(CONSENT_KEY, val); } catch (e) {}
+        try { localStorage.setItem(CONSENT_KEY, "dismissed"); } catch (e) {}
         if (banner) banner.classList.remove("show");
-        applyConsent(val);
       });
     });
 

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 336 64" role="img" aria-labelledby="tt-logo-title">
+  <title id="tt-logo-title">Trash Talk</title>
+  <path d="M15 5h34a11 11 0 0 1 11 11v20a11 11 0 0 1-11 11H37L15 58l4-11h-4A11 11 0 0 1 4 36V16A11 11 0 0 1 15 5Z" fill="#00d4aa" stroke="#0a0d11" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="32" cy="26" r="13" fill="#f0f4f8" stroke="#0a0d11" stroke-width="3.5"/>
+  <path d="M22 16c7 6 7 14 0 20M42 16c-7 6-7 14 0 20" fill="none" stroke="#0a0d11" stroke-width="3" stroke-linecap="round"/>
+  <text x="76" y="44" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="900" font-style="italic" letter-spacing="0.5" fill="#f0f4f8" stroke="#0a0d11" stroke-width="3" stroke-linejoin="round" paint-order="stroke">TRASH TALK</text>
+</svg>

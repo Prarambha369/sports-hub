@@ -1,4 +1,6 @@
-# Kick Sports
+# Trash Talk
+
+<img src="assets/img/trash-talk-logo.svg" alt="Trash Talk" height="56" />
 
 A sports news and scores hub built on public data offered for reuse: ESPN headlines shown under ESPN's RSS terms, fixtures and results from an open sports API, and highlights from the leagues' own YouTube channels.
 
@@ -19,7 +21,7 @@ No live streams are hosted, linked or embedded.
 |---|---|
 | `index.html` | Sport tiles, scores & fixtures, official highlights, latest headlines |
 | `news.html` | All headlines, filterable by `?sport=` |
-| `partnership.html`, `contact.html` | Advertising standards and contact |
+| `partnership.html`, `contact.html` | Advertising standards and contact (via GitHub Issues) |
 | `legal/` | Privacy, cookies, disclaimer and DMCA |
 
 ## How the data flows

@@ -63,7 +63,7 @@ def iso(pub):
         return None
 
 
-USER_AGENT = "Mozilla/5.0 (compatible; kick-sports-news/1.0)"
+USER_AGENT = "Mozilla/5.0 (compatible; trash-talk-news/1.0)"
 
 
 def fetch(url):

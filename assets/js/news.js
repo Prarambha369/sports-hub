@@ -74,7 +74,7 @@
           var label = filtered[0].sportLabel;
           document.getElementById("news-title").textContent = label + " News";
           document.getElementById("news-sub").textContent = "Latest " + label + " headlines from " + filtered[0].source + ".";
-          document.title = label + " News | Kick Sports";
+          document.title = label + " News | Trash Talk";
         }
         render(list, filtered, sport ? "No headlines for this sport right now." : "No headlines right now. Check back soon.");
       }
